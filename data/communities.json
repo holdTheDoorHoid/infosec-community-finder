@@ -364,7 +364,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "user-seed-file",
     "https://bruce.computer/"
@@ -1412,8 +1412,8 @@
    "guild_id": "1152039892495376525",
    "discord_name": "Phish Club",
    "discord_description": "A 501(c)(3) nonprofit dedicated to making cybersec fun and engaging with hands-on workshops, networking, and mentorship!",
-   "members": 912,
-   "online": 164,
+   "members": 913,
+   "online": 76,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -1426,7 +1426,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "user-seed-file"
    ],
@@ -1543,6 +1543,11 @@
      "date": "2026-12-16",
      "members": 912,
      "online": 164
+    },
+    {
+     "date": "2026-12-20",
+     "members": 913,
+     "online": 76
     }
    ],
    "category": "general",
@@ -1954,8 +1959,8 @@
    "guild_id": "546776636352364576",
    "discord_name": "Airplanes.Live - ADS-B plane tracking",
    "discord_description": "The worlds largest independent aircraft tracking and spotting.",
-   "members": 6851,
-   "online": 1027,
+   "members": 6862,
+   "online": 909,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -1968,7 +1973,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "user-seed-file"
    ],
@@ -2090,6 +2095,11 @@
      "date": "2026-12-16",
      "members": 6851,
      "online": 1027
+    },
+    {
+     "date": "2026-12-20",
+     "members": 6862,
+     "online": 909
     }
    ],
    "category": "adjacent",
@@ -2136,7 +2146,7 @@
    "discord_name": "Apres Cyber Slopes Summit",
    "discord_description": null,
    "members": 127,
-   "online": 17,
+   "online": 11,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -2149,7 +2159,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -2271,6 +2281,11 @@
      "date": "2026-12-16",
      "members": 127,
      "online": 17
+    },
+    {
+     "date": "2026-12-20",
+     "members": 127,
+     "online": 11
     }
    ],
    "category": "conference",
@@ -2317,8 +2332,8 @@
    "guild_id": "1020273460045422643",
    "discord_name": "BalCCon2k26",
    "discord_description": "Balkan Computer Congress - BalCCon2k26 18| 19| 20 September 2026,  Novi Sad, Vojvodina, Serbia, Europe, Earth, Milky Way www.balccon.org",
-   "members": 393,
-   "online": 76,
+   "members": 392,
+   "online": 60,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -2331,7 +2346,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -2453,6 +2468,11 @@
      "date": "2026-12-16",
      "members": 393,
      "online": 76
+    },
+    {
+     "date": "2026-12-20",
+     "members": 392,
+     "online": 60
     }
    ],
    "category": "conference",
@@ -2503,8 +2523,8 @@
    "guild_id": "895358728893759489",
    "discord_name": "BSidesSLC",
    "discord_description": null,
-   "members": 906,
-   "online": 138,
+   "members": 904,
+   "online": 104,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -2517,7 +2537,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -2639,6 +2659,11 @@
      "date": "2026-12-16",
      "members": 906,
      "online": 138
+    },
+    {
+     "date": "2026-12-20",
+     "members": 904,
+     "online": 104
     }
    ],
    "category": "conference",
@@ -2695,7 +2720,7 @@
    "discord_name": "BSides Charlotte",
    "discord_description": "This server is the home of BSides Charlotte & FrostCon. Two events that take place in the Charlotte, NC area annually. The events are focused on cybersecurity education and awareness.",
    "members": 766,
-   "online": 93,
+   "online": 64,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -2708,7 +2733,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -2830,6 +2855,11 @@
      "date": "2026-12-16",
      "members": 766,
      "online": 93
+    },
+    {
+     "date": "2026-12-20",
+     "members": 766,
+     "online": 64
     }
    ],
    "category": "conference",
@@ -2881,7 +2911,7 @@
    "discord_name": "BSides Columbus",
    "discord_description": null,
    "members": 122,
-   "online": 25,
+   "online": 19,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -2894,7 +2924,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -3016,6 +3046,11 @@
      "date": "2026-12-16",
      "members": 122,
      "online": 25
+    },
+    {
+     "date": "2026-12-20",
+     "members": 122,
+     "online": 19
     }
    ],
    "category": "conference",
@@ -3065,7 +3100,7 @@
    "discord_name": "BSides CT",
    "discord_description": null,
    "members": 309,
-   "online": 48,
+   "online": 36,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -3078,7 +3113,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -3200,6 +3235,11 @@
      "date": "2026-12-16",
      "members": 309,
      "online": 48
+    },
+    {
+     "date": "2026-12-20",
+     "members": 309,
+     "online": 36
     }
    ],
    "category": "conference",
@@ -3439,8 +3479,8 @@
    "guild_id": "747866151547306084",
    "discord_name": "BSidesDFW",
    "discord_description": null,
-   "members": 965,
-   "online": 154,
+   "members": 964,
+   "online": 124,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -3453,7 +3493,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -3575,6 +3615,11 @@
      "date": "2026-12-16",
      "members": 965,
      "online": 154
+    },
+    {
+     "date": "2026-12-20",
+     "members": 964,
+     "online": 124
     }
    ],
    "category": "conference",
@@ -4001,7 +4046,7 @@
    "discord_name": "BSides Leeds",
    "discord_description": null,
    "members": 298,
-   "online": 46,
+   "online": 33,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -4014,7 +4059,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -4136,6 +4181,11 @@
      "date": "2026-12-16",
      "members": 298,
      "online": 46
+    },
+    {
+     "date": "2026-12-20",
+     "members": 298,
+     "online": 33
     }
    ],
    "category": "conference",
@@ -4191,8 +4241,8 @@
    "guild_id": "1462256830875963642",
    "discord_name": "BSides Memphis",
    "discord_description": null,
-   "members": 100,
-   "online": 19,
+   "members": 101,
+   "online": 18,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -4205,7 +4255,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -4327,6 +4377,11 @@
      "date": "2026-12-16",
      "members": 100,
      "online": 19
+    },
+    {
+     "date": "2026-12-20",
+     "members": 101,
+     "online": 18
     }
    ],
    "category": "conference",
@@ -4381,7 +4436,7 @@
    "discord_name": "BSidesMKE",
    "discord_description": null,
    "members": 87,
-   "online": 25,
+   "online": 21,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -4394,7 +4449,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -4516,6 +4571,11 @@
      "date": "2026-12-16",
      "members": 87,
      "online": 25
+    },
+    {
+     "date": "2026-12-20",
+     "members": 87,
+     "online": 21
     }
    ],
    "category": "conference",
@@ -4742,7 +4802,7 @@
    "discord_name": "BSidesRoc",
    "discord_description": null,
    "members": 404,
-   "online": 70,
+   "online": 49,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -4755,7 +4815,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -4877,6 +4937,11 @@
      "date": "2026-12-16",
      "members": 404,
      "online": 70
+    },
+    {
+     "date": "2026-12-20",
+     "members": 404,
+     "online": 49
     }
    ],
    "category": "conference",
@@ -4940,7 +5005,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -5018,7 +5083,7 @@
    "discord_name": "BSides Tampa",
    "discord_description": null,
    "members": 1236,
-   "online": 182,
+   "online": 116,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -5031,7 +5096,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -5153,6 +5218,11 @@
      "date": "2026-12-16",
      "members": 1236,
      "online": 182
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1236,
+     "online": 116
     }
    ],
    "category": "conference",
@@ -5205,7 +5275,7 @@
    "discord_name": "BSides SWFL",
    "discord_description": null,
    "members": 67,
-   "online": 15,
+   "online": 10,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -5218,7 +5288,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -5340,6 +5410,11 @@
      "date": "2026-12-16",
      "members": 67,
      "online": 15
+    },
+    {
+     "date": "2026-12-20",
+     "members": 67,
+     "online": 10
     }
    ],
    "category": "conference",
@@ -5387,8 +5462,8 @@
    "guild_id": "762515705936871485",
    "discord_name": "CactusCon Community",
    "discord_description": null,
-   "members": 2733,
-   "online": 401,
+   "members": 2736,
+   "online": 308,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -5401,7 +5476,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker",
     "https://github.com/Blazenda/hacker_discords"
@@ -5526,6 +5601,11 @@
      "date": "2026-12-16",
      "members": 2733,
      "online": 401
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2736,
+     "online": 308
     }
    ],
    "category": "conference",
@@ -5758,7 +5838,7 @@
    "discord_name": "CarolinaCon",
    "discord_description": null,
    "members": 313,
-   "online": 55,
+   "online": 40,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -5771,7 +5851,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -5893,6 +5973,11 @@
      "date": "2026-12-16",
      "members": 313,
      "online": 55
+    },
+    {
+     "date": "2026-12-20",
+     "members": 313,
+     "online": 40
     }
    ],
    "category": "conference",
@@ -6506,8 +6591,8 @@
    "guild_id": "1070118406839353427",
    "discord_name": "Pacific Hackers",
    "discord_description": "Hacker conglomerate based in the San Francisco bay area. All are welcome!",
-   "members": 579,
-   "online": 76,
+   "members": 582,
+   "online": 51,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -6520,7 +6605,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -6637,6 +6722,11 @@
      "date": "2026-12-16",
      "members": 579,
      "online": 76
+    },
+    {
+     "date": "2026-12-20",
+     "members": 582,
+     "online": 51
     }
    ],
    "category": "regional",
@@ -9625,8 +9715,8 @@
    "guild_id": "674084187728379924",
    "discord_name": "VCFed",
    "discord_description": "Welcome to the Vintage Computer Federation's Discord! You should join if you are interested in Vintage Computers, socializing with people that use them and going to events where they are.",
-   "members": 1527,
-   "online": 425,
+   "members": 1529,
+   "online": 314,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -9639,7 +9729,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "lsoh-con-tracker"
    ],
@@ -9741,6 +9831,11 @@
      "date": "2026-12-15",
      "members": 1527,
      "online": 425
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1529,
+     "online": 314
     }
    ],
    "category": "adjacent",
@@ -9958,8 +10053,8 @@
    "guild_id": "884967422598189106",
    "discord_name": "Blue Team Con",
    "discord_description": null,
-   "members": 1440,
-   "online": 210,
+   "members": 1439,
+   "online": 145,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -9972,7 +10067,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/invite/qkmq6MdK48 (via web search, top.gg listing)",
     "https://blueteamcon.com/"
@@ -10097,6 +10192,11 @@
      "date": "2026-12-16",
      "members": 1440,
      "online": 210
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1439,
+     "online": 145
     }
    ],
    "category": "conference",
@@ -10149,8 +10249,8 @@
    "guild_id": "1131429246141743155",
    "discord_name": "BSides Atlanta",
    "discord_description": "Discord server for BSides Atlanta!",
-   "members": 1035,
-   "online": 142,
+   "members": 1034,
+   "online": 108,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -10163,7 +10263,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://bsidesatl.info/"
    ],
@@ -10287,6 +10387,11 @@
      "date": "2026-12-16",
      "members": 1035,
      "online": 142
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1034,
+     "online": 108
     }
    ],
    "category": "conference",
@@ -11243,8 +11348,8 @@
    "guild_id": "1104260613812793354",
    "discord_name": "BSides312",
    "discord_description": "The official Discord of BSides312; Chicago's biggest little infosec and hacking conference! https://bsides312.org",
-   "members": 264,
-   "online": 54,
+   "members": 265,
+   "online": 42,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -11257,7 +11362,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://bsides312.org/"
    ],
@@ -11381,6 +11486,11 @@
      "date": "2026-12-16",
      "members": 264,
      "online": 54
+    },
+    {
+     "date": "2026-12-20",
+     "members": 265,
+     "online": 42
     }
    ],
    "category": "conference",
@@ -11432,7 +11542,7 @@
    "discord_name": "BSides Vilnius",
    "discord_description": null,
    "members": 262,
-   "online": 29,
+   "online": 22,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -11445,7 +11555,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.elbsides.eu/2026/"
    ],
@@ -11569,6 +11679,11 @@
      "date": "2026-12-16",
      "members": 262,
      "online": 29
+    },
+    {
+     "date": "2026-12-20",
+     "members": 262,
+     "online": 22
     }
    ],
    "category": "conference",
@@ -11806,7 +11921,7 @@
    "discord_name": "BSides Michigan",
    "discord_description": null,
    "members": 388,
-   "online": 88,
+   "online": 66,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -11819,7 +11934,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.bsidesdetroit.org/discord.html"
    ],
@@ -11943,6 +12058,11 @@
      "date": "2026-12-16",
      "members": 388,
      "online": 88
+    },
+    {
+     "date": "2026-12-20",
+     "members": 388,
+     "online": 66
     }
    ],
    "category": "conference",
@@ -11991,7 +12111,7 @@
    "discord_name": "BSides Nashville",
    "discord_description": null,
    "members": 118,
-   "online": 19,
+   "online": 15,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -12004,7 +12124,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://x.com/bsidesnash"
    ],
@@ -12128,6 +12248,11 @@
      "date": "2026-12-16",
      "members": 118,
      "online": 19
+    },
+    {
+     "date": "2026-12-20",
+     "members": 118,
+     "online": 15
     }
    ],
    "category": "conference",
@@ -12175,7 +12300,7 @@
    "discord_name": "BSides Orlando",
    "discord_description": "BSides Orlando 2026 - September 26, 2026",
    "members": 1564,
-   "online": 230,
+   "online": 160,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -12188,7 +12313,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://bsidesorlando.org/discord/"
    ],
@@ -12312,6 +12437,11 @@
      "date": "2026-12-16",
      "members": 1564,
      "online": 230
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1564,
+     "online": 160
     }
    ],
    "category": "conference",
@@ -12506,8 +12636,8 @@
    "guild_id": "686622375386808355",
    "discord_name": "Black Hills Infosec",
    "discord_description": "Welcome to the Black Hills Infosec Discord server. This is a community where you can ask and answer infosec questions.",
-   "members": 61670,
-   "online": 7295,
+   "members": 61700,
+   "online": 5370,
    "size_tier": "huge",
    "verified": false,
    "partnered": true,
@@ -12520,7 +12650,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.linkedin.com/posts/jordansnapper_17-cybersecurity-discord-servers-you-must-activity-7289533871006584832-IV-2/",
     "https://flare.io/learn/resources/blog/cybersecurity-discord-servers",
@@ -12648,6 +12778,11 @@
      "date": "2026-12-16",
      "members": 61670,
      "online": 7295
+    },
+    {
+     "date": "2026-12-20",
+     "members": 61700,
+     "online": 5370
     }
    ],
    "category": "general",
@@ -14184,8 +14319,8 @@
    "guild_id": "1136633570404872308",
    "discord_name": "ANY.RUN Community",
    "discord_description": "Welcome to ANY.RUN's official Discord server. Connect with cybersecurity enthusiasts, malware researchers, and experts.",
-   "members": 25817,
-   "online": 4902,
+   "members": 26040,
+   "online": 4220,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -14198,7 +14333,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.linkedin.com/posts/jordansnapper_17-cybersecurity-discord-servers-you-must-activity-7289533871006584832-IV-2/",
     "https://www.linkedin.com/posts/jordansnapper_17-cybersecurity-discord-servers-you-must-activity-7289533871006584832-IV-2"
@@ -14323,6 +14458,11 @@
      "date": "2026-12-16",
      "members": 25817,
      "online": 4902
+    },
+    {
+     "date": "2026-12-20",
+     "members": 26040,
+     "online": 4220
     }
    ],
    "category": "tool",
@@ -14720,8 +14860,8 @@
    "guild_id": "559875483295154188",
    "discord_name": "Bounty Hunters",
    "discord_description": "Bounty Hunters: For bug hunters, researchers, learners, and sharers in cybersecurity and bug hunting.",
-   "members": 18826,
-   "online": 1899,
+   "members": 18836,
+   "online": 1573,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -14734,7 +14874,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.linkedin.com/posts/jordansnapper_17-cybersecurity-discord-servers-you-must-activity-7289533871006584832-IV-2/",
     "https://discord.com/servers/bounty-hunters-559875483295154188",
@@ -14863,6 +15003,11 @@
      "date": "2026-12-16",
      "members": 18826,
      "online": 1899
+    },
+    {
+     "date": "2026-12-20",
+     "members": 18836,
+     "online": 1573
     }
    ],
    "category": "appsec",
@@ -14913,8 +15058,8 @@
    "guild_id": "1245573322184593448",
    "discord_name": "Casio Hacking Community",
    "discord_description": "Cộng đồng Hack Casio sibidi",
-   "members": 1179,
-   "online": 56,
+   "members": 1180,
+   "online": 75,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -14927,7 +15072,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/casio-hacking-community-1245573322184593448"
    ],
@@ -15051,6 +15196,11 @@
      "date": "2026-12-16",
      "members": 1179,
      "online": 56
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1180,
+     "online": 75
     }
    ],
    "category": "adjacent",
@@ -16639,7 +16789,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/0xswezy-cybersecurity-1508580167730204774"
    ],
@@ -16753,7 +16903,7 @@
    "discord_name": "PC Security Channel",
    "discord_description": "Welcome to the PC Security Channel, a YouTube channel hosted by Leo which discusses cyber-security and related topics.",
    "members": 17384,
-   "online": 2251,
+   "online": 2234,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -16766,7 +16916,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/pc-security-channel-273258082451193858",
     "https://flare.io/learn/resources/blog/cybersecurity-discord-servers",
@@ -16888,6 +17038,11 @@
      "date": "2026-12-16",
      "members": 17384,
      "online": 2251
+    },
+    {
+     "date": "2026-12-20",
+     "members": 17384,
+     "online": 2234
     }
    ],
    "category": "creator",
@@ -17127,8 +17282,8 @@
    "guild_id": "319555028341882885",
    "discord_name": "Bugcrowd Community",
    "discord_description": "Welcome to Bugcrowd's Discord community! Join us to talk about everything security research, bug hunting, and cybersecurity (and pizza).",
-   "members": 21342,
-   "online": 1701,
+   "members": 21376,
+   "online": 1371,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -17141,7 +17296,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/bugcrowd-community-319555028341882885",
     "https://github.com/Blazenda/hacker_discords",
@@ -17269,6 +17424,11 @@
      "date": "2026-12-16",
      "members": 21342,
      "online": 1701
+    },
+    {
+     "date": "2026-12-20",
+     "members": 21376,
+     "online": 1371
     }
    ],
    "category": "appsec",
@@ -19044,8 +19204,8 @@
    "guild_id": "1404439707118731375",
    "discord_name": "backdoor",
    "discord_description": "Backdoor — некоммерческое IT-сообщество, объединяющее участников с различным уровнем технической подготовки, интересами и взглядами. Основными направлениями сообщества являются информационные технологии, программирование, Linux, информационная безопасность, разработка программного обеспечения и т.д",
-   "members": 1969,
-   "online": 269,
+   "members": 1943,
+   "online": 220,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -19058,7 +19218,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/backdoor-1404439707118731375"
    ],
@@ -19182,6 +19342,11 @@
      "date": "2026-12-16",
      "members": 1969,
      "online": 269
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1943,
+     "online": 220
     }
    ],
    "category": "general",
@@ -19403,8 +19568,8 @@
    "guild_id": "1414146515139559495",
    "discord_name": "PrimeSec",
    "discord_description": "Hands on cybersecurity, red teaming, ethical hacking, bug bounty, and nonstop CTFs. Learn to think like an attacker, sharpen your skills, and grow with a community that gets it. Free courses, OSCP prep, tools, writeups, OSINT, malware analysis, exploit dev, reverse engineering, network security.",
-   "members": 2098,
-   "online": 117,
+   "members": 2115,
+   "online": 156,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -19417,7 +19582,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/primesec-1414146515139559495",
     "https://blueteam-academy.com/blog/best-cybersecurity-discord-servers/"
@@ -19537,6 +19702,11 @@
      "date": "2026-12-16",
      "members": 2098,
      "online": 117
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2115,
+     "online": 156
     }
    ],
    "category": "general",
@@ -21895,8 +22065,8 @@
    "guild_id": "571342175678234640",
    "discord_name": "PC Help Hub",
    "discord_description": "A hub for PC Help and more. Massive community, high standards and great processes. No tolerance for abuse or harassment, welcoming to all.",
-   "members": 133097,
-   "online": 29630,
+   "members": 133072,
+   "online": 22507,
    "size_tier": "huge",
    "verified": false,
    "partnered": false,
@@ -21909,7 +22079,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/pc-help-hub-571342175678234640"
    ],
@@ -22028,6 +22198,11 @@
      "date": "2026-12-16",
      "members": 133097,
      "online": 29630
+    },
+    {
+     "date": "2026-12-20",
+     "members": 133072,
+     "online": 22507
     }
    ],
    "category": "general",
@@ -23594,8 +23769,8 @@
    "guild_id": "1248176458816295042",
    "discord_name": "PRISEC | Private Security Organization",
    "discord_description": "PRISEC is a SCP/Anomaly genre custom GOI. Mainly in faction warfare games that fight against other players and factions. Lead and owned by Gspeed06 for 5 years.",
-   "members": 976,
-   "online": 239,
+   "members": 981,
+   "online": 226,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -23608,7 +23783,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/prisec-private-security-organization-1248176458816295042"
    ],
@@ -23727,6 +23902,11 @@
      "date": "2026-12-16",
      "members": 976,
      "online": 239
+    },
+    {
+     "date": "2026-12-20",
+     "members": 981,
+     "online": 226
     }
    ],
    "category": "general",
@@ -23956,8 +24136,8 @@
    "guild_id": "1304870962914918442",
    "discord_name": "BC Security Corporation",
    "discord_description": "We make games! We are currently working on a Roblox game called Project Initiate, a fast paced Ultrakill inspired game.",
-   "members": 1212,
-   "online": 280,
+   "members": 1207,
+   "online": 244,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -23970,7 +24150,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/bc-security-corporation-1304870962914918442"
    ],
@@ -24094,6 +24274,11 @@
      "date": "2026-12-16",
      "members": 1212,
      "online": 280
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1207,
+     "online": 244
     }
    ],
    "category": "general",
@@ -24135,7 +24320,7 @@
    "discord_name": "Pinewood Builders Security Team",
    "discord_description": "PBST is the private paramilitary force of Pinewood Builders. Communicate as security, talk with others, and have fun! Roblox Sci-Fi",
    "members": 6478,
-   "online": 1603,
+   "online": 1473,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -24148,7 +24333,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/pinewood-builders-security-team-438134543837560832"
    ],
@@ -24267,6 +24452,11 @@
      "date": "2026-12-16",
      "members": 6478,
      "online": 1603
+    },
+    {
+     "date": "2026-12-20",
+     "members": 6478,
+     "online": 1473
     }
    ],
    "category": "general",
@@ -24689,9 +24879,9 @@
    "invite_code": "blurcommunity",
    "guild_id": "537045170743541781",
    "discord_name": "Blur Community",
-   "discord_description": "Blur Community Server! Home of Powered-Up racing game BLUR and Drifters.",
-   "members": 18600,
-   "online": 2039,
+   "discord_description": "Blur Community Server! Home of Powered-Up racing game BLUR (2010).",
+   "members": 18624,
+   "online": 1558,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -24704,7 +24894,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/blur-community-537045170743541781"
    ],
@@ -24828,6 +25018,11 @@
      "date": "2026-12-16",
      "members": 18600,
      "online": 2039
+    },
+    {
+     "date": "2026-12-20",
+     "members": 18624,
+     "online": 1558
     }
    ],
    "category": "general",
@@ -25216,8 +25411,8 @@
    "guild_id": "1029086143666466918",
    "discord_name": "Blue Flames",
    "discord_description": "Team de editores",
-   "members": 1464,
-   "online": 105,
+   "members": 1462,
+   "online": 55,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -25230,7 +25425,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/blue-flames-1029086143666466918"
    ],
@@ -25354,6 +25549,11 @@
      "date": "2026-12-16",
      "members": 1464,
      "online": 105
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1462,
+     "online": 55
     }
    ],
    "category": "general",
@@ -26288,8 +26488,8 @@
    "guild_id": "811713809537433650",
    "discord_name": "BaddBlood Customs",
    "discord_description": "BaddBloodCustoms is your top source for some of the best TOS compliant/Lore Friendly Vehicles for FiveM!!",
-   "members": 8689,
-   "online": 1897,
+   "members": 8679,
+   "online": 1560,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -26302,7 +26502,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/baddblood-customs-811713809537433650"
    ],
@@ -26426,6 +26626,11 @@
      "date": "2026-12-16",
      "members": 8689,
      "online": 1897
+    },
+    {
+     "date": "2026-12-20",
+     "members": 8679,
+     "online": 1560
     }
    ],
    "category": "general",
@@ -26998,8 +27203,8 @@
    "guild_id": "1107682482935058452",
    "discord_name": "BA Chads",
    "discord_description": "We are a TOS-compliant Barbarian Assault boosting discord! We cannot wait to help you with any BA needs! FAST & CHEAP!",
-   "members": 2260,
-   "online": 581,
+   "members": 2259,
+   "online": 376,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -27012,7 +27217,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/ba-chads-1107682482935058452"
    ],
@@ -27136,6 +27341,11 @@
      "date": "2026-12-16",
      "members": 2260,
      "online": 581
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2259,
+     "online": 376
     }
    ],
    "category": "general",
@@ -27330,8 +27540,8 @@
    "guild_id": "1028816916250382427",
    "discord_name": "Wanexia Mods ʚଓ",
    "discord_description": "Rockstar rules compliant, licensed clothes and body creator server. Everything on this server is protected by the DMCA. ❤",
-   "members": 4993,
-   "online": 856,
+   "members": 4987,
+   "online": 1030,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -27344,7 +27554,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/wanexia-mods-eo-1028816916250382427"
    ],
@@ -27448,6 +27658,11 @@
      "date": "2026-12-15",
      "members": 4993,
      "online": 856
+    },
+    {
+     "date": "2026-12-20",
+     "members": 4987,
+     "online": 1030
     }
    ],
    "category": "general",
@@ -27660,8 +27875,8 @@
    "guild_id": "568144127569428481",
    "discord_name": "BA Boosts",
    "discord_description": "𝐎𝐒𝐑𝐒 𝐁𝐚𝐫𝐛𝐚𝐫𝐢𝐚𝐧 𝐀𝐬𝐬𝐚𝐮𝐥𝐭 𝐁𝐨𝐨𝐬𝐭𝐬     𝐘𝐨𝐮 𝐩𝐚𝐲, 𝐰𝐞 𝐩𝐥𝐚𝐲, 𝐲𝐨𝐮 𝐀𝐅𝐊.....       BA Boosts offers carries for all  Barbarian Assault rewards, with fast team-forming and prices that won't break your GP stack - all fully compliant with Jagex ToS.",
-   "members": 9511,
-   "online": 2228,
+   "members": 9518,
+   "online": 2026,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -27674,7 +27889,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/ba-boosts-568144127569428481"
    ],
@@ -27798,6 +28013,11 @@
      "date": "2026-12-16",
      "members": 9511,
      "online": 2228
+    },
+    {
+     "date": "2026-12-20",
+     "members": 9518,
+     "online": 2026
     }
    ],
    "category": "general",
@@ -28009,8 +28229,8 @@
    "guild_id": "1208594104175300668",
    "discord_name": "4 Finns - SWBF2",
    "discord_description": "Star Wars Battlefront II (2017) PC events, hacker reports, and modded servers!",
-   "members": 2329,
-   "online": 570,
+   "members": 2328,
+   "online": 321,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -28023,7 +28243,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/4-finns-swbf2-1208594104175300668"
    ],
@@ -28147,6 +28367,11 @@
      "date": "2026-12-16",
      "members": 2329,
      "online": 570
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2328,
+     "online": 321
     }
    ],
    "category": "general",
@@ -28482,8 +28707,8 @@
    "guild_id": "1250106338827178045",
    "discord_name": "BosINT / OSINTNova",
    "discord_description": "We are a community of OSINT analysts, researchers, ethical hackers, and cybersecurity experts. Official server for OSINTNova & BosINT.",
-   "members": 4683,
-   "online": 607,
+   "members": 4680,
+   "online": 531,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -28496,7 +28721,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/bosint-osintnova-1250106338827178045",
     "https://osintnova.com"
@@ -28622,6 +28847,11 @@
      "date": "2026-12-16",
      "members": 4683,
      "online": 607
+    },
+    {
+     "date": "2026-12-20",
+     "members": 4680,
+     "online": 531
     }
    ],
    "category": "osint",
@@ -29930,8 +30160,8 @@
    "guild_id": "1100513930423570584",
    "discord_name": "Buteco dos Devs",
    "discord_description": "Seja muito bem-vindo ao Buteco dos Dev, o ponto de encontro definitivo para quem vive de tecnologia, mas não dispensa uma boa resenha. Aqui, nossa missão é simples: reunir programadores, entusiastas e mentes curiosas em um ambiente descontraído, sem barreiras e cheio de troca de conhecimento real.",
-   "members": 12055,
-   "online": 1685,
+   "members": 12044,
+   "online": 812,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -29944,7 +30174,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/buteco-dos-devs-1100513930423570584"
    ],
@@ -30068,6 +30298,11 @@
      "date": "2026-12-16",
      "members": 12055,
      "online": 1685
+    },
+    {
+     "date": "2026-12-20",
+     "members": 12044,
+     "online": 812
     }
    ],
    "category": "general",
@@ -30124,7 +30359,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/alpha-force-br-2026-900878630882779156"
    ],
@@ -30433,8 +30668,8 @@
    "guild_id": "516706472218853376",
    "discord_name": "PassThor 🐏",
    "discord_description": "¿Quieres conocer gente nueva? ¿Mirar películas con gente desconocida? ¿Deseas participar y poder ganar eventos de la comunidad? Este es el lugar indicado!",
-   "members": 53830,
-   "online": 2120,
+   "members": 53843,
+   "online": 583,
    "size_tier": "huge",
    "verified": false,
    "partnered": false,
@@ -30447,7 +30682,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/passthor-516706472218853376"
    ],
@@ -30566,6 +30801,11 @@
      "date": "2026-12-16",
      "members": 53830,
      "online": 2120
+    },
+    {
+     "date": "2026-12-20",
+     "members": 53843,
+     "online": 583
     }
    ],
    "category": "general",
@@ -30978,7 +31218,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/benji-central-1499445124533452992"
    ],
@@ -31113,8 +31353,8 @@
    "guild_id": "279045092386406400",
    "discord_name": "Autodidatas em Inglês",
    "discord_description": "Quer aprender inglês de maneira descontraída e ainda fazer diversas amizades? Você veio pro lugar certo! Welcome ;)",
-   "members": 21992,
-   "online": 1233,
+   "members": 22037,
+   "online": 654,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -31127,7 +31367,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/autodidatas-em-ingles-279045092386406400"
    ],
@@ -31251,6 +31491,11 @@
      "date": "2026-12-16",
      "members": 21992,
      "online": 1233
+    },
+    {
+     "date": "2026-12-20",
+     "members": 22037,
+     "online": 654
     }
    ],
    "category": "general",
@@ -31649,8 +31894,8 @@
    "guild_id": "994240917756199002",
    "discord_name": "VD Racing League",
    "discord_description": "F1 Crossplay Racing League/Community 🟥 | +2,000 members community🔥| Biggest league out there (besides PSGL and WOR) | Different Roles, Giveaways & More! | VD Racing League, Your home for racing. | English 🇬🇧",
-   "members": 2546,
-   "online": 88,
+   "members": 2461,
+   "online": 164,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -31663,7 +31908,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/vd-racing-league-994240917756199002"
    ],
@@ -31767,6 +32012,11 @@
      "date": "2026-12-15",
      "members": 2546,
      "online": 88
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2461,
+     "online": 164
     }
    ],
    "category": "general",
@@ -31808,8 +32058,8 @@
    "guild_id": "1232857644134563860",
    "discord_name": "Black Veil Brides",
    "discord_description": "The official Discord server of Black Veil Brides",
-   "members": 6819,
-   "online": 832,
+   "members": 6815,
+   "online": 651,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -31822,7 +32072,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/black-veil-brides-1232857644134563860"
    ],
@@ -31946,6 +32196,11 @@
      "date": "2026-12-16",
      "members": 6819,
      "online": 832
+    },
+    {
+     "date": "2026-12-20",
+     "members": 6815,
+     "online": 651
     }
    ],
    "category": "general",
@@ -32164,8 +32419,8 @@
    "guild_id": "736609006553923684",
    "discord_name": "BSides Pakistan",
    "discord_description": "Pakistan's Premier Cybersecurity Community!",
-   "members": 4119,
-   "online": 216,
+   "members": 4122,
+   "online": 159,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -32178,7 +32433,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/bsides-pakistan-736609006553923684"
    ],
@@ -32302,6 +32557,11 @@
      "date": "2026-12-16",
      "members": 4119,
      "online": 216
+    },
+    {
+     "date": "2026-12-20",
+     "members": 4122,
+     "online": 159
     }
    ],
    "category": "regional",
@@ -32529,8 +32789,8 @@
    "guild_id": "985094920631103578",
    "discord_name": "Undertale Yellow",
    "discord_description": "Undertale Yellow Fanserver. Coming back slowly to build more of a community besides Undertale, owned by Goobie, previous by Noxxy.",
-   "members": 5066,
-   "online": 1645,
+   "members": 5048,
+   "online": 1149,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -32543,7 +32803,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/servers/undertale-yellow-985094920631103578"
    ],
@@ -32647,6 +32907,11 @@
      "date": "2026-12-15",
      "members": 5066,
      "online": 1645
+    },
+    {
+     "date": "2026-12-20",
+     "members": 5048,
+     "online": 1149
     }
    ],
    "category": "general",
@@ -33128,7 +33393,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://disboard.org/server/1482805419016716481"
    ],
@@ -33592,7 +33857,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://disboard.org/server/1398730115843751956"
    ],
@@ -34689,8 +34954,8 @@
    "guild_id": "512624039370555403",
    "discord_name": "PINCE",
    "discord_description": "PINCE is a scanner and reverse engineering tool, focused on games, but usable on anything that runs on Linux.",
-   "members": 664,
-   "online": 118,
+   "members": 663,
+   "online": 125,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -34703,7 +34968,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://raw.githubusercontent.com/mhxion/awesome-discord-communities/master/README.md",
     "https://github.com/korcankaraokcu/PINCE"
@@ -34823,6 +35088,11 @@
      "date": "2026-12-16",
      "members": 664,
      "online": 118
+    },
+    {
+     "date": "2026-12-20",
+     "members": 663,
+     "online": 125
     }
    ],
    "category": "tool",
@@ -35053,8 +35323,8 @@
    "guild_id": "302893570862612482",
    "discord_name": "0x00sec Official",
    "discord_description": null,
-   "members": 9658,
-   "online": 983,
+   "members": 9664,
+   "online": 834,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -35067,7 +35337,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://raw.githubusercontent.com/web3Gurung/security-focused-discord-servers/main/README.md"
    ],
@@ -35191,6 +35461,11 @@
      "date": "2026-12-16",
      "members": 9658,
      "online": 983
+    },
+    {
+     "date": "2026-12-20",
+     "members": 9664,
+     "online": 834
     }
    ],
    "category": "general",
@@ -35624,7 +35899,7 @@
    "discord_name": "Blockchain PenTesting",
    "discord_description": null,
    "members": 2296,
-   "online": 130,
+   "online": 112,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -35637,7 +35912,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://raw.githubusercontent.com/web3Gurung/security-focused-discord-servers/main/README.md"
    ],
@@ -35761,6 +36036,11 @@
      "date": "2026-12-16",
      "members": 2296,
      "online": 130
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2296,
+     "online": 112
     }
    ],
    "category": "appsec",
@@ -36324,8 +36604,8 @@
    "guild_id": "1041015037906661396",
    "discord_name": "Pen Ace - Hacking Time",
    "discord_description": null,
-   "members": 82,
-   "online": 13,
+   "members": 83,
+   "online": 11,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -36338,7 +36618,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://raw.githubusercontent.com/UberGuidoZ/Discord-Stuff/main/Discord-Servers.md"
    ],
@@ -36457,6 +36737,11 @@
      "date": "2026-12-16",
      "members": 82,
      "online": 13
+    },
+    {
+     "date": "2026-12-20",
+     "members": 83,
+     "online": 11
     }
    ],
    "category": "general",
@@ -37427,8 +37712,8 @@
    "guild_id": "721484489217540166",
    "discord_name": "Pentest Laboratories",
    "discord_description": null,
-   "members": 1484,
-   "online": 130,
+   "members": 1482,
+   "online": 129,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -37441,7 +37726,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://gist.github.com/johnnyxmas/7a2e78a1d46512c0b1d9c1f8b3a03ee9"
    ],
@@ -37560,6 +37845,11 @@
      "date": "2026-12-16",
      "members": 1484,
      "online": 130
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1482,
+     "online": 129
     }
    ],
    "category": "general",
@@ -37994,8 +38284,8 @@
    "guild_id": "524223341385482240",
    "discord_name": "Below0Day",
    "discord_description": null,
-   "members": 1291,
-   "online": 54,
+   "members": 1290,
+   "online": 44,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -38008,7 +38298,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://gist.github.com/johnnyxmas/7a2e78a1d46512c0b1d9c1f8b3a03ee9"
    ],
@@ -38132,6 +38422,11 @@
      "date": "2026-12-16",
      "members": 1291,
      "online": 54
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1290,
+     "online": 44
     }
    ],
    "category": "general",
@@ -38180,8 +38475,8 @@
    "guild_id": "713431283056771084",
    "discord_name": "BurbSec",
    "discord_description": "The world's most well-known, community-based information security and hacking organization! Don't let InfoSec distract you from hacking.",
-   "members": 2223,
-   "online": 324,
+   "members": 2229,
+   "online": 244,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -38194,7 +38489,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://gist.github.com/johnnyxmas/7a2e78a1d46512c0b1d9c1f8b3a03ee9"
    ],
@@ -38318,6 +38613,11 @@
      "date": "2026-12-16",
      "members": 2223,
      "online": 324
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2229,
+     "online": 244
     }
    ],
    "category": "regional",
@@ -38550,8 +38850,8 @@
    "guild_id": "709582434894741584",
    "discord_name": "Blue Team Village",
    "discord_description": "Blue Team Village (BTV) is a place and a community built for and by cyber defenders.",
-   "members": 9196,
-   "online": 1483,
+   "members": 9199,
+   "online": 1266,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -38564,7 +38864,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://gist.github.com/johnnyxmas/7a2e78a1d46512c0b1d9c1f8b3a03ee9",
     "https://blueteamvillage.org/"
@@ -38689,6 +38989,11 @@
      "date": "2026-12-16",
      "members": 9196,
      "online": 1483
+    },
+    {
+     "date": "2026-12-20",
+     "members": 9199,
+     "online": 1266
     }
    ],
    "category": "village",
@@ -38921,8 +39226,8 @@
    "guild_id": "1091207023942696960",
    "discord_name": "Arcanum Discord",
    "discord_description": null,
-   "members": 9258,
-   "online": 1328,
+   "members": 9272,
+   "online": 977,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -38935,7 +39240,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://flare.io/learn/resources/blog/cybersecurity-discord-servers"
    ],
@@ -39059,6 +39364,11 @@
      "date": "2026-12-16",
      "members": 9258,
      "online": 1328
+    },
+    {
+     "date": "2026-12-20",
+     "members": 9272,
+     "online": 977
     }
    ],
    "category": "creator",
@@ -39122,7 +39432,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://oliviagallucci.com/cybersecurity-discord-servers/"
    ],
@@ -39984,8 +40294,8 @@
    "guild_id": "839540810282041364",
    "discord_name": "Application Security Village",
    "discord_description": "This is the official community for the Application Security Village featured at DEF CON and RSA Conference.",
-   "members": 1571,
-   "online": 167,
+   "members": 1567,
+   "online": 115,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -39998,7 +40308,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://oliviagallucci.com/cybersecurity-discord-servers/"
    ],
@@ -40122,6 +40432,11 @@
      "date": "2026-12-16",
      "members": 1571,
      "online": 167
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1567,
+     "online": 115
     }
    ],
    "category": "village",
@@ -40706,8 +41021,8 @@
    "guild_id": "757657728230359202",
    "discord_name": "VSec",
    "discord_description": "VSec is a non-profit InfoSec community that are trying to unify the different local infosec groups in Nordics/Denmark by providing a shared communication platform. VSec is meant to be a community for the community by the community.",
-   "members": 828,
-   "online": 56,
+   "members": 823,
+   "online": 115,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -40720,7 +41035,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://blog.bushidotoken.net/p/infosec-discord-servers.html"
    ],
@@ -40824,6 +41139,11 @@
      "date": "2026-12-15",
      "members": 828,
      "online": 56
+    },
+    {
+     "date": "2026-12-20",
+     "members": 823,
+     "online": 115
     }
    ],
    "category": "regional",
@@ -41406,8 +41726,8 @@
    "guild_id": "709752884257882135",
    "discord_name": "Bellingcat",
    "discord_description": "Come hang out with open source research enthusiasts, share knowledge and experiences, and learn lots!",
-   "members": 42771,
-   "online": 4667,
+   "members": 42797,
+   "online": 3694,
    "size_tier": "large",
    "verified": false,
    "partnered": true,
@@ -41420,7 +41740,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://blog.bushidotoken.net/p/infosec-discord-servers.html"
    ],
@@ -41544,6 +41864,11 @@
      "date": "2026-12-16",
      "members": 42771,
      "online": 4667
+    },
+    {
+     "date": "2026-12-20",
+     "members": 42797,
+     "online": 3694
     }
    ],
    "category": "osint",
@@ -41773,8 +42098,8 @@
    "guild_id": "990435451334688768",
    "discord_name": "OwlSec",
    "discord_description": "Your spot for hands-on cybersecurity, red teaming, ethical hacking, and nonstop CTF action. Learn to think like an attacker, sharpen your skills, and grow with a community that actually gets it. Jump in and earn your OvO tag.",
-   "members": 182548,
-   "online": 14823,
+   "members": 182962,
+   "online": 14014,
    "size_tier": "huge",
    "verified": false,
    "partnered": true,
@@ -41787,7 +42112,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://accesscyber.co/blog/infosec-cybersecurity-discord-servers",
     "https://discord.com/servers/owlsec-990435451334688768"
@@ -41907,6 +42232,11 @@
      "date": "2026-12-16",
      "members": 182548,
      "online": 14823
+    },
+    {
+     "date": "2026-12-20",
+     "members": 182962,
+     "online": 14014
     }
    ],
    "category": "redteam",
@@ -42128,8 +42458,8 @@
    "guild_id": "475809878682763275",
    "discord_name": "0x0539.net",
    "discord_description": null,
-   "members": 1312,
-   "online": 93,
+   "members": 1311,
+   "online": 84,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -42142,7 +42472,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Blazenda/hacker_discords"
    ],
@@ -42266,6 +42596,11 @@
      "date": "2026-12-16",
      "members": 1312,
      "online": 93
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1311,
+     "online": 84
     }
    ],
    "category": "redteam",
@@ -42310,7 +42645,7 @@
    "discord_name": "Amass",
    "discord_description": "Official community server for the OWASP Amass Project, that performs in-depth attack surface mapping and asset discovery",
    "members": 4882,
-   "online": 295,
+   "online": 251,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -42323,7 +42658,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Blazenda/hacker_discords",
     "https://github.com/owasp-amass/amass"
@@ -42448,6 +42783,11 @@
      "date": "2026-12-16",
      "members": 4882,
      "online": 295
+    },
+    {
+     "date": "2026-12-20",
+     "members": 4882,
+     "online": 251
     }
    ],
    "category": "tool",
@@ -42494,8 +42834,8 @@
    "guild_id": "811339885922615336",
    "discord_name": "Blue Team Labs Online ☁",
    "discord_description": null,
-   "members": 6581,
-   "online": 617,
+   "members": 6579,
+   "online": 374,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -42508,7 +42848,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Blazenda/hacker_discords"
    ],
@@ -42632,6 +42972,11 @@
      "date": "2026-12-16",
      "members": 6581,
      "online": 617
+    },
+    {
+     "date": "2026-12-20",
+     "members": 6579,
+     "online": 374
     }
    ],
    "category": "blueteam",
@@ -43603,8 +43948,8 @@
    "guild_id": "682798224435970200",
    "discord_name": "Biohackers Digital",
    "discord_description": "A bio-hacking community primarily focused on RFID, magnet, and other sub dermal implants.",
-   "members": 4047,
-   "online": 914,
+   "members": 4041,
+   "online": 749,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -43617,7 +43962,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Blazenda/hacker_discords"
    ],
@@ -43741,6 +44086,11 @@
      "date": "2026-12-16",
      "members": 4047,
      "online": 914
+    },
+    {
+     "date": "2026-12-20",
+     "members": 4041,
+     "online": 749
     }
    ],
    "category": "hardware",
@@ -47588,8 +47938,8 @@
    "guild_id": "672476651753308210",
    "discord_name": "Unofficial INE/eLearnSecurity/PTA Server",
    "discord_description": "Welcome to the INE discord server! Here you can find help for the courses and for any Cyber Security topic!",
-   "members": 5660,
-   "online": 351,
+   "members": 5661,
+   "online": 529,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -47602,7 +47952,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Blazenda/hacker_discords"
    ],
@@ -47706,6 +48056,11 @@
      "date": "2026-12-15",
      "members": 5660,
      "online": 351
+    },
+    {
+     "date": "2026-12-20",
+     "members": 5661,
+     "online": 529
     }
    ],
    "category": "learning",
@@ -48860,8 +49215,8 @@
    "guild_id": "634870139476770816",
    "discord_name": "OverTheWire",
    "discord_description": "Discord support server for https://overthewire.org/ - a free cybersec wargame set",
-   "members": 28003,
-   "online": 2585,
+   "members": 28025,
+   "online": 2643,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -48874,7 +49229,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://overthewire.org/information/chat.html"
    ],
@@ -48993,6 +49348,11 @@
      "date": "2026-12-16",
      "members": 28003,
      "online": 2585
+    },
+    {
+     "date": "2026-12-20",
+     "members": 28025,
+     "online": 2643
     }
    ],
    "category": "ctf",
@@ -49220,8 +49580,8 @@
    "guild_id": "1159124119074381945",
    "discord_name": "PortSwigger",
    "discord_description": "A place where security professionals, hobbyists, and passionate Burp users can hang out, chat, and collaborate.",
-   "members": 21440,
-   "online": 2197,
+   "members": 21493,
+   "online": 2486,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -49234,7 +49594,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://portswigger.net/discord-community"
    ],
@@ -49353,6 +49713,11 @@
      "date": "2026-12-16",
      "members": 21440,
      "online": 2197
+    },
+    {
+     "date": "2026-12-20",
+     "members": 21493,
+     "online": 2486
     }
    ],
    "category": "appsec",
@@ -49769,7 +50134,7 @@
    "discord_name": "b01lersCTF",
    "discord_description": null,
    "members": 3042,
-   "online": 349,
+   "online": 322,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -49782,7 +50147,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://b01lers.com/discord.html"
    ],
@@ -49906,6 +50271,11 @@
      "date": "2026-12-16",
      "members": 3042,
      "online": 349
+    },
+    {
+     "date": "2026-12-20",
+     "members": 3042,
+     "online": 322
     }
    ],
    "category": "ctf",
@@ -51242,8 +51612,8 @@
    "guild_id": "1361847998342103140",
    "discord_name": "Overflow",
    "discord_description": null,
-   "members": 99922,
-   "online": 4222,
+   "members": 99577,
+   "online": 4791,
    "size_tier": "huge",
    "verified": false,
    "partnered": false,
@@ -51256,7 +51626,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/invite/overflowhub"
    ],
@@ -51355,6 +51725,11 @@
      "date": "2026-12-16",
      "members": 99922,
      "online": 4222
+    },
+    {
+     "date": "2026-12-20",
+     "members": 99577,
+     "online": 4791
     }
    ],
    "category": "creator",
@@ -51776,8 +52151,8 @@
    "guild_id": "1084304804836298832",
    "discord_name": "UnixGuy Cyber Security",
    "discord_description": null,
-   "members": 14192,
-   "online": 780,
+   "members": 14170,
+   "online": 626,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -51790,7 +52165,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.gg/6MEBYF5ght"
    ],
@@ -51894,6 +52269,11 @@
      "date": "2026-12-15",
      "members": 14192,
      "online": 780
+    },
+    {
+     "date": "2026-12-20",
+     "members": 14170,
+     "online": 626
     }
    ],
    "category": "careers",
@@ -53356,8 +53736,8 @@
    "guild_id": "1100085665766572142",
    "discord_name": "Arcadia",
    "discord_description": "Community of hackers, reverse engineers, cyberpunks, rogue artists, and midnight philosophers. We dissect systems, bend code, forge tools, and trade truths in neon-lit shadows.",
-   "members": 3732,
-   "online": 382,
+   "members": 3721,
+   "online": 305,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -53370,7 +53750,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.bettercap.org/",
     "https://github.com/bettercap/bettercap",
@@ -53496,6 +53876,11 @@
      "date": "2026-12-16",
      "members": 3732,
      "online": 382
+    },
+    {
+     "date": "2026-12-20",
+     "members": 3721,
+     "online": 305
     }
    ],
    "category": "general",
@@ -54256,8 +54641,8 @@
    "guild_id": "717022042313982033",
    "discord_name": "Car Hacking Village HQ",
    "discord_description": "The Car Hacking Village (CHV) is a 501(c)(3) Non-Profit Corporation empowering researchers passionate about the safety and security of over a billion vehicles globally to share and learn. CHV provides education and awareness by operating at different security conferences.",
-   "members": 2187,
-   "online": 297,
+   "members": 2189,
+   "online": 267,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -54270,7 +54655,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.villageidiot.io (redirected to villageidiotlabs.org content, fetched via cached alias)",
     "https://www.carhackingvillage.com/"
@@ -54395,6 +54780,11 @@
      "date": "2026-12-16",
      "members": 2187,
      "online": 297
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2189,
+     "online": 267
     }
    ],
    "category": "village",
@@ -54444,8 +54834,8 @@
    "guild_id": "712050883134750792",
    "discord_name": "Aerospace Village",
    "discord_description": null,
-   "members": 1858,
-   "online": 337,
+   "members": 1856,
+   "online": 275,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -54458,7 +54848,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://aerospacevillage.org"
    ],
@@ -54582,6 +54972,11 @@
      "date": "2026-12-16",
      "members": 1858,
      "online": 337
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1856,
+     "online": 275
     }
    ],
    "category": "village",
@@ -54633,7 +55028,7 @@
    "discord_name": "Physical Security Village",
    "discord_description": "Physical Security Village (PSV) is a security awareness initiative that makes appearances at security conferences!",
    "members": 1030,
-   "online": 186,
+   "online": 124,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -54646,7 +55041,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.physsec.org"
    ],
@@ -54765,6 +55160,11 @@
      "date": "2026-12-16",
      "members": 1030,
      "online": 186
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1030,
+     "online": 124
     }
    ],
    "category": "village",
@@ -55170,8 +55570,8 @@
    "guild_id": "342348155637202944",
    "discord_name": "BadgeMakers",
    "discord_description": "If you're tryna make PCB art and blinky sh!t, you're in the right place. Now with 100% more DEF CON Village!",
-   "members": 1298,
-   "online": 342,
+   "members": 1300,
+   "online": 271,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -55184,7 +55584,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://badge.life"
    ],
@@ -55308,6 +55708,11 @@
      "date": "2026-12-16",
      "members": 1298,
      "online": 342
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1300,
+     "online": 271
     }
    ],
    "category": "creator",
@@ -56464,7 +56869,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://dc404.org/",
     "https://github.com/DefconParrot/DefconGroups/blob/main/DCGroups/DCG_USA.md"
@@ -59445,8 +59850,8 @@
    "guild_id": "1427744740182462564",
    "discord_name": "ADS-B / SDR Feeder Image",
    "discord_description": null,
-   "members": 560,
-   "online": 90,
+   "members": 561,
+   "online": 92,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -59459,7 +59864,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://adsb.im"
    ],
@@ -59583,6 +59988,11 @@
      "date": "2026-12-16",
      "members": 560,
      "online": 90
+    },
+    {
+     "date": "2026-12-20",
+     "members": 561,
+     "online": 92
     }
    ],
    "category": "tool",
@@ -59627,8 +60037,8 @@
    "guild_id": "838754106705313812",
    "discord_name": "Adversary Village",
    "discord_description": null,
-   "members": 2356,
-   "online": 235,
+   "members": 2357,
+   "online": 178,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -59641,7 +60051,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://adversaryvillage.org",
     "https://adversaryvillage.org/discord/"
@@ -59766,6 +60176,11 @@
      "date": "2026-12-16",
      "members": 2356,
      "online": 235
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2357,
+     "online": 178
     }
    ],
    "category": "village",
@@ -59830,7 +60245,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.callcentervillage.com"
    ],
@@ -59952,6 +60367,11 @@
     },
     {
      "date": "2026-12-16",
+     "members": 8,
+     "online": 6
+    },
+    {
+     "date": "2026-12-20",
      "members": 8,
      "online": 6
     }
@@ -61659,7 +62079,7 @@
    "discord_name": "1BitSquared",
    "discord_description": "All things open-source electronics, embedded, FPGA and ASIC. The community server for products and projects surrounding  https://1BitSquared.com",
    "members": 4920,
-   "online": 951,
+   "online": 826,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -61672,7 +62092,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://1bitsquared.com/pages/chat"
    ],
@@ -61796,6 +62216,11 @@
      "date": "2026-12-16",
      "members": 4920,
      "online": 951
+    },
+    {
+     "date": "2026-12-20",
+     "members": 4920,
+     "online": 826
     }
    ],
    "category": "hardware",
@@ -62588,8 +63013,8 @@
    "guild_id": "524045675848269845",
    "discord_name": "Professor Messer",
    "discord_description": null,
-   "members": 84201,
-   "online": 11999,
+   "members": 84308,
+   "online": 6396,
    "size_tier": "huge",
    "verified": false,
    "partnered": false,
@@ -62602,7 +63027,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.professormesser.com/"
    ],
@@ -62721,6 +63146,11 @@
      "date": "2026-12-16",
      "members": 84201,
      "online": 11999
+    },
+    {
+     "date": "2026-12-20",
+     "members": 84308,
+     "online": 6396
     }
    ],
    "category": "creator",
@@ -62766,8 +63196,8 @@
    "guild_id": "1024691600619745334",
    "discord_name": "Patchstack Alliance",
    "discord_description": "Welcome to the Patchstack Alliance community – we invite all open-source developers and security researchers to connect!",
-   "members": 3847,
-   "online": 309,
+   "members": 3888,
+   "online": 335,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -62780,7 +63210,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://patchstack.com/alliance/"
    ],
@@ -62899,6 +63329,11 @@
      "date": "2026-12-16",
      "members": 3847,
      "online": 309
+    },
+    {
+     "date": "2026-12-20",
+     "members": 3888,
+     "online": 335
     }
    ],
    "category": "appsec",
@@ -63487,8 +63922,8 @@
    "guild_id": "327254708534116352",
    "discord_name": "adafruit",
    "discord_description": "Adafruit community",
-   "members": 37925,
-   "online": 4343,
+   "members": 37921,
+   "online": 3638,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -63501,7 +63936,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://blog.adafruit.com/2020/02/29/adafruits-community-discord-server-is-now-in-server-discovery-join-16000-makers-adafruit-discordapp-discord/",
     "https://blog.adafruit.com/2018/05/14/join-the-adafruit-community-on-discord-discordapp-adafruit-discord/"
@@ -63626,6 +64061,11 @@
      "date": "2026-12-16",
      "members": 37925,
      "online": 4343
+    },
+    {
+     "date": "2026-12-20",
+     "members": 37921,
+     "online": 3638
     }
    ],
    "category": "adjacent",
@@ -64207,7 +64647,7 @@
    "discord_name": "BlackGirlsHack",
    "discord_description": "Welcome to the hub for all your World Domination needs!  #BlackGirlsHack #BGH",
    "members": 549,
-   "online": 29,
+   "online": 21,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -64220,7 +64660,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://linktr.ee/blackgirlshack"
    ],
@@ -64344,6 +64784,11 @@
      "date": "2026-12-16",
      "members": 549,
      "online": 29
+    },
+    {
+     "date": "2026-12-20",
+     "members": 549,
+     "online": 21
     }
    ],
    "category": "affinity",
@@ -64780,8 +65225,8 @@
    "guild_id": "1002774831961481247",
    "discord_name": "VX Feed",
    "discord_description": null,
-   "members": 6569,
-   "online": 943,
+   "members": 6556,
+   "online": 836,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -64794,7 +65239,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://x.com/vxunderground/status/1650678065138216960"
    ],
@@ -64898,6 +65343,11 @@
      "date": "2026-12-15",
      "members": 6569,
      "online": 943
+    },
+    {
+     "date": "2026-12-20",
+     "members": 6556,
+     "online": 836
     }
    ],
    "category": "blueteam",
@@ -65492,8 +65942,8 @@
    "guild_id": "1202577947068866560",
    "discord_name": "CardPuter",
    "discord_description": null,
-   "members": 2261,
-   "online": 246,
+   "members": 2264,
+   "online": 212,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -65506,7 +65956,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://cardputer.wiki/faqs.html"
    ],
@@ -65630,6 +66080,11 @@
      "date": "2026-12-16",
      "members": 2261,
      "online": 246
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2264,
+     "online": 212
     }
    ],
    "category": "tool",
@@ -66217,8 +66672,8 @@
    "guild_id": "519965153559576590",
    "discord_name": "OSINT-FR",
    "discord_description": null,
-   "members": 35763,
-   "online": 1603,
+   "members": 35849,
+   "online": 3121,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -66231,7 +66686,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/invite/dWY9sWFKYD"
    ],
@@ -66350,6 +66805,11 @@
      "date": "2026-12-16",
      "members": 35763,
      "online": 1603
+    },
+    {
+     "date": "2026-12-20",
+     "members": 35849,
+     "online": 3121
     }
    ],
    "category": "osint",
@@ -66397,8 +66857,8 @@
    "guild_id": "688790821293654169",
    "discord_name": "Brigada Osint",
    "discord_description": "Comunidad de Analistas de Inteligencia en Fuentes Abiertas",
-   "members": 1738,
-   "online": 100,
+   "members": 1740,
+   "online": 61,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -66411,7 +66871,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/invite/brigada-osint-688790821293654169"
    ],
@@ -66535,6 +66995,11 @@
      "date": "2026-12-16",
      "members": 1738,
      "online": 100
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1740,
+     "online": 61
     }
    ],
    "category": "osint",
@@ -66578,8 +67043,8 @@
    "guild_id": "1010992718492741674",
    "discord_name": "Osint For All",
    "discord_description": null,
-   "members": 736,
-   "online": 34,
+   "members": 735,
+   "online": 25,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -66592,7 +67057,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.com/invite/2NN87XHc9A"
    ],
@@ -66711,6 +67176,11 @@
      "date": "2026-12-16",
      "members": 736,
      "online": 34
+    },
+    {
+     "date": "2026-12-20",
+     "members": 735,
+     "online": 25
     }
    ],
    "category": "osint",
@@ -66934,8 +67404,8 @@
    "guild_id": "861923838911578143",
    "discord_name": "Antisyphon Training",
    "discord_description": "Antisyphon Training helps you in all aspects of your journey in cybersecurity, from training to community support.",
-   "members": 33669,
-   "online": 3654,
+   "members": 33666,
+   "online": 2576,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -66948,7 +67418,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.antisyphontraining.com/faq/"
    ],
@@ -67072,6 +67542,11 @@
      "date": "2026-12-16",
      "members": 33669,
      "online": 3654
+    },
+    {
+     "date": "2026-12-20",
+     "members": 33666,
+     "online": 2576
     }
    ],
    "category": "learning",
@@ -71747,8 +72222,8 @@
    "guild_id": "293482862362099712",
    "discord_name": "Army of Rynlar",
    "discord_description": "A friendly gaming community with professional support and players of every level!",
-   "members": 1624,
-   "online": 109,
+   "members": 1623,
+   "online": 105,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -71761,7 +72236,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discordservers.com/server/293482862362099712"
    ],
@@ -71875,6 +72350,11 @@
      "date": "2026-12-16",
      "members": 1624,
      "online": 109
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1623,
+     "online": 105
     }
    ],
    "category": "general",
@@ -72180,7 +72660,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://owasp.org/slack/invite"
    ],
@@ -72251,7 +72731,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://ghst.ly/BHSlack"
    ],
@@ -72533,7 +73013,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://slack.binary.ninja/"
    ],
@@ -73080,7 +73560,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://atomicredteam.io/slack"
    ],
@@ -73148,7 +73628,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.volatilityfoundation.org/slack"
    ],
@@ -74430,7 +74910,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://0x00sec.org/"
    ],
@@ -74575,7 +75055,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.bleepingcomputer.com/forums/"
    ],
@@ -75870,7 +76350,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.openwall.com/lists/oss-security/"
    ],
@@ -75937,7 +76417,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://underc0de.org/foro/"
    ],
@@ -80777,7 +81257,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://community.bitwarden.com/"
    ],
@@ -81238,7 +81718,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discourse.pi-hole.net/"
    ],
@@ -83997,8 +84477,8 @@
    "guild_id": "565729779505037312",
    "discord_name": "AU Ethical Hacking Club",
    "discord_description": null,
-   "members": 611,
-   "online": 47,
+   "members": 612,
+   "online": 29,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -84011,7 +84491,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://ehc.auburn.edu/discord/",
     "https://github.com/ljyjl",
@@ -84133,6 +84613,11 @@
      "date": "2026-12-16",
      "members": 611,
      "online": 47
+    },
+    {
+     "date": "2026-12-20",
+     "members": 612,
+     "online": 29
     }
    ],
    "category": "redteam",
@@ -87797,7 +88282,7 @@
    "discord_name": "Association of Cyber Engineers",
    "discord_description": null,
    "members": 328,
-   "online": 47,
+   "online": 32,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -87810,7 +88295,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://orgs.latech.edu/ace/"
    ],
@@ -87929,6 +88414,11 @@
      "date": "2026-12-16",
      "members": 328,
      "online": 47
+    },
+    {
+     "date": "2026-12-20",
+     "members": 328,
+     "online": 32
     }
    ],
    "category": "learning",
@@ -88326,8 +88816,8 @@
    "guild_id": "886153865223868446",
    "discord_name": "BERKE1337",
    "discord_description": "BERKE1337 is UC Berkeley's cybersecurity club. If you are interested in learning cybersecurity, how to hack, participating in competitions, and meeting cool people, come join us!",
-   "members": 967,
-   "online": 96,
+   "members": 970,
+   "online": 70,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -88340,7 +88830,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://1337.berkeley.edu/"
    ],
@@ -88459,6 +88949,11 @@
      "date": "2026-12-16",
      "members": 967,
      "online": 96
+    },
+    {
+     "date": "2026-12-20",
+     "members": 970,
+     "online": 70
     }
    ],
    "category": "learning",
@@ -88509,8 +89004,8 @@
    "guild_id": "510986939319713803",
    "discord_name": "ACM Cyber",
    "discord_description": "A UCLA student-run club on a mission to make cybersecurity simple and accessible to everyone.",
-   "members": 2054,
-   "online": 189,
+   "members": 2056,
+   "online": 174,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -88523,7 +89018,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.acmcyber.com/discord/",
     "https://github.com/uclaacm"
@@ -88643,6 +89138,11 @@
      "date": "2026-12-16",
      "members": 2054,
      "online": 189
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2056,
+     "online": 174
     }
    ],
    "category": "ctf",
@@ -88879,7 +89379,7 @@
    "discord_name": "Batman's Kitchen",
    "discord_description": null,
    "members": 1399,
-   "online": 138,
+   "online": 113,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -88892,7 +89392,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://uwctf.cs.washington.edu",
     "https://www.batmans.kitchen/"
@@ -89012,6 +89512,11 @@
      "date": "2026-12-16",
      "members": 1399,
      "online": 138
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1399,
+     "online": 113
     }
    ],
    "category": "ctf",
@@ -90298,8 +90803,8 @@
    "guild_id": "622914467956523009",
    "discord_name": "ACM Cyber",
    "discord_description": null,
-   "members": 1032,
-   "online": 88,
+   "members": 1030,
+   "online": 86,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -90312,7 +90817,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://cyber.acmucsd.com/"
    ],
@@ -90431,6 +90936,11 @@
      "date": "2026-12-16",
      "members": 1032,
      "online": 88
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1030,
+     "online": 86
     }
    ],
    "category": "ctf",
@@ -91372,8 +91882,8 @@
    "guild_id": "811826393549111336",
    "discord_name": "OSS - We're in (⌐■_■)",
    "discord_description": "CSUF's forefront Cybersecurity Club",
-   "members": 1128,
-   "online": 204,
+   "members": 1127,
+   "online": 80,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -91386,7 +91896,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.osscsuf.org/discord"
    ],
@@ -91500,6 +92010,11 @@
      "date": "2026-12-16",
      "members": 1128,
      "online": 204
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1127,
+     "online": 80
     }
    ],
    "category": "learning",
@@ -91735,7 +92250,7 @@
    "discord_name": "Carleton Cybersecurity Club",
    "discord_description": null,
    "members": 1178,
-   "online": 168,
+   "online": 87,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -91748,7 +92263,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://cucybersec.club/"
    ],
@@ -91867,6 +92382,11 @@
      "date": "2026-12-16",
      "members": 1178,
      "online": 168
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1178,
+     "online": 87
     }
    ],
    "category": "learning",
@@ -92076,8 +92596,8 @@
    "guild_id": "669718700043141140",
    "discord_name": "PolyCyber",
    "discord_description": "PolyCyber, la communauté en cybersécurité de Polytechnique Montréal",
-   "members": 1664,
-   "online": 287,
+   "members": 1662,
+   "online": 112,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -92090,7 +92610,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://polycyber.io/en/join/"
    ],
@@ -92204,6 +92724,11 @@
      "date": "2026-12-16",
      "members": 1664,
      "online": 287
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1662,
+     "online": 112
     }
    ],
    "category": "ctf",
@@ -93134,7 +93659,7 @@
    "discord_name": "UnitedCTF",
    "discord_description": null,
    "members": 1199,
-   "online": 267,
+   "online": 116,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -93147,7 +93672,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://unitedctf.ca/"
    ],
@@ -93246,6 +93771,11 @@
      "date": "2026-12-15",
      "members": 1199,
      "online": 267
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1199,
+     "online": 116
     }
    ],
    "category": "ctf",
@@ -93465,7 +93995,7 @@
    "discord_name": "Cambridge CyberSoc",
    "discord_description": null,
    "members": 471,
-   "online": 52,
+   "online": 36,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -93478,7 +94008,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://cybersoc.soc.srcf.net/"
    ],
@@ -93597,6 +94127,11 @@
      "date": "2026-12-16",
      "members": 471,
      "online": 52
+    },
+    {
+     "date": "2026-12-20",
+     "members": 471,
+     "online": 36
     }
    ],
    "category": "learning",
@@ -93646,7 +94181,7 @@
    "discord_name": "AFNOM",
    "discord_description": null,
    "members": 1351,
-   "online": 127,
+   "online": 84,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -93659,7 +94194,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://afnom.net/",
     "https://github.com/ENUSEC/UK-University-CyberSec-Societies-Lookup/blob/master/README.md",
@@ -93780,6 +94315,11 @@
      "date": "2026-12-16",
      "members": 1351,
      "online": 127
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1351,
+     "online": 84
     }
    ],
    "category": "ctf",
@@ -95640,7 +96180,7 @@
    "discord_name": "BC Security",
    "discord_description": "Cybersecurity Community",
    "members": 2487,
-   "online": 279,
+   "online": 218,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -95653,7 +96193,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/BC-SECURITY/Empire"
    ],
@@ -95772,6 +96312,11 @@
      "date": "2026-12-16",
      "members": 2487,
      "online": 279
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2487,
+     "online": 218
     }
    ],
    "category": "tool",
@@ -96183,8 +96728,8 @@
    "guild_id": "843915806748180492",
    "discord_name": "Caido",
    "discord_description": "The web hacking toolkit designed to scale manual testing through AI and teamwork.",
-   "members": 4913,
-   "online": 860,
+   "members": 4926,
+   "online": 673,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -96197,7 +96742,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/caido/caido",
     "https://caido.io"
@@ -96317,6 +96862,11 @@
      "date": "2026-12-16",
      "members": 4913,
      "online": 860
+    },
+    {
+     "date": "2026-12-20",
+     "members": 4926,
+     "online": 673
     }
    ],
    "category": "tool",
@@ -96364,8 +96914,8 @@
    "guild_id": "1359155597223792691",
    "discord_name": "Adaptix-Framework",
    "discord_description": null,
-   "members": 463,
-   "online": 83,
+   "members": 466,
+   "online": 61,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -96378,7 +96928,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://adaptix-framework.gitbook.io/adaptix-framework"
    ],
@@ -96497,6 +97047,11 @@
      "date": "2026-12-16",
      "members": 463,
      "online": 83
+    },
+    {
+     "date": "2026-12-20",
+     "members": 466,
+     "online": 61
     }
    ],
    "category": "tool",
@@ -96543,8 +97098,8 @@
    "guild_id": "930892639908282438",
    "discord_name": "Parrot Security",
    "discord_description": null,
-   "members": 5922,
-   "online": 504,
+   "members": 5939,
+   "online": 351,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -96557,7 +97112,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.parrotsec.org/"
    ],
@@ -96671,6 +97226,11 @@
      "date": "2026-12-16",
      "members": 5922,
      "online": 504
+    },
+    {
+     "date": "2026-12-20",
+     "members": 5939,
+     "online": 351
     }
    ],
    "category": "tool",
@@ -97238,7 +97798,7 @@
    "discord_name": "BlahCats",
    "discord_description": null,
    "members": 477,
-   "online": 59,
+   "online": 48,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -97251,7 +97811,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/hugsy/gef",
     "https://github.com/hugsy/ctfhub"
@@ -97371,6 +97931,11 @@
      "date": "2026-12-16",
      "members": 477,
      "online": 59
+    },
+    {
+     "date": "2026-12-20",
+     "members": 477,
+     "online": 48
     }
    ],
    "category": "tool",
@@ -97781,7 +98346,7 @@
    "discord_name": "Binary Golf",
    "discord_description": null,
    "members": 232,
-   "online": 49,
+   "online": 50,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -97794,7 +98359,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://binary.golf/"
    ],
@@ -97913,6 +98478,11 @@
      "date": "2026-12-16",
      "members": 232,
      "online": 49
+    },
+    {
+     "date": "2026-12-20",
+     "members": 232,
+     "online": 50
     }
    ],
    "category": "tool",
@@ -100124,7 +100694,7 @@
    "discord_name": "Akto",
    "discord_description": null,
    "members": 503,
-   "online": 15,
+   "online": 14,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -100137,7 +100707,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/akto-api-security/akto"
    ],
@@ -100256,6 +100826,11 @@
      "date": "2026-12-16",
      "members": 503,
      "online": 15
+    },
+    {
+     "date": "2026-12-20",
+     "members": 503,
+     "online": 14
     }
    ],
    "category": "tool",
@@ -100481,8 +101056,8 @@
    "guild_id": "1001989222967812147",
    "discord_name": "PentesterLab",
    "discord_description": "Join a community of hackers, learners, and professionals leveling up in web security, code review, and real-world vulnerability research. Whether you're stuck on a lab, want to discuss a CVE, or just need meme support...  you're in the right place.",
-   "members": 2154,
-   "online": 165,
+   "members": 2159,
+   "online": 187,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -100495,7 +101070,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.pentesterlab.com"
    ],
@@ -100609,6 +101184,11 @@
      "date": "2026-12-16",
      "members": 2154,
      "online": 165
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2159,
+     "online": 187
     }
    ],
    "category": "learning",
@@ -101562,8 +102142,8 @@
    "guild_id": "415155913897279498",
    "discord_name": "Underc0de",
    "discord_description": "Hacking, in/seguridad, programación, QA, y más. Comparte y encuentra charlas, cursos, certificaciones y más. Gratis.",
-   "members": 4889,
-   "online": 266,
+   "members": 4886,
+   "online": 80,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -101576,7 +102156,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://linktr.ee/underc0de"
    ],
@@ -101675,6 +102255,11 @@
      "date": "2026-12-15",
      "members": 4889,
      "online": 266
+    },
+    {
+     "date": "2026-12-20",
+     "members": 4886,
+     "online": 80
     }
    ],
    "category": "learning",
@@ -105541,8 +106126,8 @@
    "guild_id": "1387168736955334697",
    "discord_name": "PentAGI Community",
    "discord_description": "Official community for PentAGI - autonomous AI pentest platform. Discuss ethical hacking, AI agents, security research & get help from fellow professionals. Join us in advancing AI-powered cybersecurity!",
-   "members": 1384,
-   "online": 110,
+   "members": 1390,
+   "online": 116,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -105555,7 +106140,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/vxcontrol/pentagi"
    ],
@@ -105669,6 +106254,11 @@
      "date": "2026-12-16",
      "members": 1384,
      "online": 110
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1390,
+     "online": 116
     }
    ],
    "category": "tool",
@@ -106245,8 +106835,8 @@
    "guild_id": "1105891499641684019",
    "discord_name": "BASI",
    "discord_description": "BASI is the top Discord for AI jailbreaking, red-teaming, and prompt engineering, where members push the limits of AI :)",
-   "members": 66978,
-   "online": 9581,
+   "members": 67030,
+   "online": 8162,
    "size_tier": "huge",
    "verified": false,
    "partnered": false,
@@ -106259,7 +106849,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/elder-plinius/L1B3RT4S"
    ],
@@ -106378,6 +106968,11 @@
      "date": "2026-12-16",
      "members": 66978,
      "online": 9581
+    },
+    {
+     "date": "2026-12-20",
+     "members": 67030,
+     "online": 8162
     }
    ],
    "category": "redteam",
@@ -107071,7 +107666,7 @@
    "discord_name": "PentestGPT",
    "discord_description": null,
    "members": 893,
-   "online": 35,
+   "online": 38,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -107084,7 +107679,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/GreyDGL/PentestGPT"
    ],
@@ -107198,6 +107793,11 @@
      "date": "2026-12-16",
      "members": 893,
      "online": 35
+    },
+    {
+     "date": "2026-12-20",
+     "members": 893,
+     "online": 38
     }
    ],
    "category": "tool",
@@ -107259,7 +107859,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/alam00000/bentopdf"
    ],
@@ -107378,6 +107978,11 @@
      "date": "2026-12-16",
      "members": 318,
      "online": 37
+    },
+    {
+     "date": "2026-12-20",
+     "members": 318,
+     "online": 37
     }
    ],
    "category": "tool",
@@ -107425,7 +108030,7 @@
    "discord_name": "Albumentations",
    "discord_description": null,
    "members": 182,
-   "online": 13,
+   "online": 14,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -107438,7 +108043,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/albumentations-team/albumentations"
    ],
@@ -107557,6 +108162,11 @@
      "date": "2026-12-16",
      "members": 182,
      "online": 13
+    },
+    {
+     "date": "2026-12-20",
+     "members": 182,
+     "online": 14
     }
    ],
    "category": null,
@@ -109166,8 +109776,8 @@
    "guild_id": "854285298476646421",
    "discord_name": "Bunkerity",
    "discord_description": "🛡 Official Bunkerity Discord | Open-source web security community. Secure like a Bunker 🔒 #BunkerWebCommunity",
-   "members": 1901,
-   "online": 276,
+   "members": 1903,
+   "online": 221,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -109180,7 +109790,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/bunkerity/bunkerweb"
    ],
@@ -109299,6 +109909,11 @@
      "date": "2026-12-16",
      "members": 1901,
      "online": 276
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1903,
+     "online": 221
     }
    ],
    "category": "tool",
@@ -109520,7 +110135,7 @@
    "discord_name": "Black Lantern Security",
    "discord_description": "This is the official community discord for Black Lantern Security. Join in to talk cybersecutiy, tech, and nerd.",
    "members": 365,
-   "online": 64,
+   "online": 47,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -109533,7 +110148,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/blacklanternsecurity/bbot"
    ],
@@ -109652,6 +110267,11 @@
      "date": "2026-12-16",
      "members": 365,
      "online": 64
+    },
+    {
+     "date": "2026-12-20",
+     "members": 365,
+     "online": 47
     }
    ],
    "category": "redteam",
@@ -110748,8 +111368,8 @@
    "guild_id": "629812069964840991",
    "discord_name": "airgeddon",
    "discord_description": "This server is dedicated to discussing wireless network security and sharing research findings, experiences, and knowledge related to the use of the airgeddon Wi-Fi auditing tool.",
-   "members": 3359,
-   "online": 250,
+   "members": 3360,
+   "online": 191,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -110762,7 +111382,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/v1s1t0r1sh3r3/airgeddon"
    ],
@@ -110881,6 +111501,11 @@
      "date": "2026-12-16",
      "members": 3359,
      "online": 250
+    },
+    {
+     "date": "2026-12-20",
+     "members": 3360,
+     "online": 191
     }
    ],
    "category": "tool",
@@ -111286,7 +111911,7 @@
    "discord_name": "Osmedeus",
    "discord_description": null,
    "members": 634,
-   "online": 38,
+   "online": 44,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -111299,7 +111924,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/j3ssie/osmedeus"
    ],
@@ -111413,6 +112038,11 @@
      "date": "2026-12-16",
      "members": 634,
      "online": 38
+    },
+    {
+     "date": "2026-12-20",
+     "members": 634,
+     "online": 44
     }
    ],
    "category": "tool",
@@ -111602,8 +112232,8 @@
    "guild_id": "1259976765829414972",
    "discord_name": "Bjorn Cyberviking",
    "discord_description": null,
-   "members": 1400,
-   "online": 235,
+   "members": 1399,
+   "online": 169,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -111616,7 +112246,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/infinition/Bjorn"
    ],
@@ -111735,6 +112365,11 @@
      "date": "2026-12-16",
      "members": 1400,
      "online": 235
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1399,
+     "online": 169
     }
    ],
    "category": "hardware",
@@ -111797,7 +112432,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Tencent/AI-Infra-Guard"
    ],
@@ -111914,6 +112549,11 @@
     },
     {
      "date": "2026-12-16",
+     "members": 59,
+     "online": 0
+    },
+    {
+     "date": "2026-12-20",
      "members": 59,
      "online": 0
     }
@@ -112135,8 +112775,8 @@
    "guild_id": "1374962083518480506",
    "discord_name": "Bitter Security",
    "discord_description": null,
-   "members": 796,
-   "online": 101,
+   "members": 868,
+   "online": 109,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -112149,7 +112789,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/PurpleAILAB/Decepticon"
    ],
@@ -112268,6 +112908,11 @@
      "date": "2026-12-16",
      "members": 796,
      "online": 101
+    },
+    {
+     "date": "2026-12-20",
+     "members": 868,
+     "online": 109
     }
    ],
    "category": "general",
@@ -112967,8 +113612,8 @@
    "guild_id": "442462691542695948",
    "discord_name": "pret",
    "discord_description": null,
-   "members": 12505,
-   "online": 3183,
+   "members": 12501,
+   "online": 2404,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -112981,7 +113626,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/pret/pokered"
    ],
@@ -113095,6 +113740,11 @@
      "date": "2026-12-16",
      "members": 12505,
      "online": 3183
+    },
+    {
+     "date": "2026-12-20",
+     "members": 12501,
+     "online": 2404
     }
    ],
    "category": "adjacent",
@@ -113464,7 +114114,7 @@
    "discord_name": "binsider.",
    "discord_description": null,
    "members": 17,
-   "online": 5,
+   "online": 4,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -113477,7 +114127,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/orhun/binsider"
    ],
@@ -113596,6 +114246,11 @@
      "date": "2026-12-16",
      "members": 17,
      "online": 5
+    },
+    {
+     "date": "2026-12-20",
+     "members": 17,
+     "online": 4
     }
    ],
    "category": null,
@@ -116657,8 +117312,8 @@
    "guild_id": "1021371417134125106",
    "discord_name": "Armur AI - Pentest Swarm Official",
    "discord_description": null,
-   "members": 638,
-   "online": 23,
+   "members": 639,
+   "online": 14,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -116671,7 +117326,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Armur-Ai/Pentest-Swarm-AI"
    ],
@@ -116790,6 +117445,11 @@
      "date": "2026-12-16",
      "members": 638,
      "online": 23
+    },
+    {
+     "date": "2026-12-20",
+     "members": 639,
+     "online": 14
     }
    ],
    "category": "tool",
@@ -117374,8 +118034,8 @@
    "guild_id": "1194365883099922643",
    "discord_name": "AngryOxide",
    "discord_description": null,
-   "members": 511,
-   "online": 57,
+   "members": 509,
+   "online": 46,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -117388,7 +118048,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Ragnt/AngryOxide"
    ],
@@ -117507,6 +118167,11 @@
      "date": "2026-12-16",
      "members": 511,
      "online": 57
+    },
+    {
+     "date": "2026-12-20",
+     "members": 509,
+     "online": 46
     }
    ],
    "category": null,
@@ -118204,8 +118869,8 @@
    "guild_id": "754001738184392704",
    "discord_name": "beesec",
    "discord_description": "Programming & Cyber Security server",
-   "members": 2607,
-   "online": 230,
+   "members": 2611,
+   "online": 185,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -118218,7 +118883,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/bee-san/Name-That-Hash",
     "https://github.com/Jayy001/Search-That-Hash"
@@ -118338,6 +119003,11 @@
      "date": "2026-12-16",
      "members": 2607,
      "online": 230
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2611,
+     "online": 185
     }
    ],
    "category": "general",
@@ -118860,7 +119530,7 @@
    "discord_name": "BLUESPAWN Development",
    "discord_description": null,
    "members": 333,
-   "online": 40,
+   "online": 26,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -118873,7 +119543,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/ION28/BLUESPAWN"
    ],
@@ -118992,6 +119662,11 @@
      "date": "2026-12-16",
      "members": 333,
      "online": 40
+    },
+    {
+     "date": "2026-12-20",
+     "members": 333,
+     "online": 26
     }
    ],
    "category": "tool",
@@ -119196,8 +119871,8 @@
    "guild_id": "977645785170714644",
    "discord_name": "Athena OS",
    "discord_description": "Athena OS wishes to support all people who would like to start their journey in Cyber Security.",
-   "members": 2660,
-   "online": 220,
+   "members": 2657,
+   "online": 179,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -119210,7 +119885,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Athena-OS/athena"
    ],
@@ -119329,6 +120004,11 @@
      "date": "2026-12-16",
      "members": 2660,
      "online": 220
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2657,
+     "online": 179
     }
    ],
    "category": "tool",
@@ -120203,7 +120883,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/LING71671/open-reverselab"
    ],
@@ -120312,7 +120992,7 @@
    "discord_name": "AsmResolver",
    "discord_description": null,
    "members": 167,
-   "online": 47,
+   "online": 43,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -120325,7 +121005,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Washi1337/AsmResolver"
    ],
@@ -120444,6 +121124,11 @@
      "date": "2026-12-16",
      "members": 167,
      "online": 47
+    },
+    {
+     "date": "2026-12-20",
+     "members": 167,
+     "online": 43
     }
    ],
    "category": null,
@@ -120473,8 +121158,8 @@
    "guild_id": "1271847243602989188",
    "discord_name": "camera.ui",
    "discord_description": "The modern, local-first platform for professional video surveillance — built for maximum flexibility and ease of use.",
-   "members": 652,
-   "online": 61,
+   "members": 653,
+   "online": 43,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -120487,7 +121172,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/cameraui/camera.ui"
    ],
@@ -120606,6 +121291,11 @@
      "date": "2026-12-16",
      "members": 652,
      "online": 61
+    },
+    {
+     "date": "2026-12-20",
+     "members": 653,
+     "online": 43
     }
    ],
    "category": null,
@@ -121614,8 +122304,8 @@
    "guild_id": "1163365511309049948",
    "discord_name": "Abdul Wahab Junaid",
    "discord_description": "awjunaid a friendly community for Cybersecurity, Tech, AI, Programming, and Networking learners. learn and grow with us.",
-   "members": 6026,
-   "online": 263,
+   "members": 6021,
+   "online": 223,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -121628,7 +122318,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/aw-junaid/Hacking-Tools",
     "https://github.com/aw-junaid/Kali-Linux"
@@ -121748,6 +122438,11 @@
      "date": "2026-12-16",
      "members": 6026,
      "online": 263
+    },
+    {
+     "date": "2026-12-20",
+     "members": 6021,
+     "online": 223
     }
    ],
    "category": "general",
@@ -122272,8 +122967,8 @@
    "guild_id": "444206285647380482",
    "discord_name": "carlasim",
    "discord_description": null,
-   "members": 5703,
-   "online": 259,
+   "members": 5695,
+   "online": 237,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -122286,7 +122981,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/Amin-Tgz/awesome-CARLA"
    ],
@@ -122405,6 +123100,11 @@
      "date": "2026-12-16",
      "members": 5703,
      "online": 259
+    },
+    {
+     "date": "2026-12-20",
+     "members": 5695,
+     "online": 237
     }
    ],
    "category": "adjacent",
@@ -122608,8 +123308,8 @@
    "guild_id": "984864304933273650",
    "discord_name": "BlueCapeSecurity",
    "discord_description": "Blue Team Training / DFIR Community",
-   "members": 3048,
-   "online": 269,
+   "members": 3049,
+   "online": 210,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -122622,7 +123322,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/bluecapesecurity/PWF"
    ],
@@ -122741,6 +123441,11 @@
      "date": "2026-12-16",
      "members": 3048,
      "online": 269
+    },
+    {
+     "date": "2026-12-20",
+     "members": 3049,
+     "online": 210
     }
    ],
    "category": "blueteam",
@@ -123338,7 +124043,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/ADScanPro/adscan"
    ],
@@ -123457,6 +124162,11 @@
      "date": "2026-12-16",
      "members": 80,
      "online": 14
+    },
+    {
+     "date": "2026-12-20",
+     "members": 80,
+     "online": 14
     }
    ],
    "category": "tool",
@@ -123511,7 +124221,7 @@
    "discord_name": "Packj Discord Community",
    "discord_description": null,
    "members": 49,
-   "online": 0,
+   "online": 2,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -123524,7 +124234,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/ossillate-inc/packj"
    ],
@@ -123638,6 +124348,11 @@
      "date": "2026-12-16",
      "members": 49,
      "online": 0
+    },
+    {
+     "date": "2026-12-20",
+     "members": 49,
+     "online": 2
     }
    ],
    "category": "tool",
@@ -124721,7 +125436,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/KeyValueSoftwareSystems/agent-opfor"
    ],
@@ -124838,6 +125553,11 @@
     },
     {
      "date": "2026-12-16",
+     "members": 31,
+     "online": 1
+    },
+    {
+     "date": "2026-12-20",
      "members": 31,
      "online": 1
     }
@@ -125235,8 +125955,8 @@
    "guild_id": "1204285930635010048",
    "discord_name": "blah2",
    "discord_description": null,
-   "members": 199,
-   "online": 27,
+   "members": 198,
+   "online": 28,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -125249,7 +125969,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/30hours/blah2"
    ],
@@ -125368,6 +126088,11 @@
      "date": "2026-12-16",
      "members": 199,
      "online": 27
+    },
+    {
+     "date": "2026-12-20",
+     "members": 198,
+     "online": 28
     }
    ],
    "category": null,
@@ -126626,7 +127351,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/BugTraceAI/BugTraceAI"
    ],
@@ -126713,8 +127438,8 @@
    "guild_id": "533900375066017812",
    "discord_name": "Pagermon",
    "discord_description": null,
-   "members": 364,
-   "online": 50,
+   "members": 363,
+   "online": 48,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -126727,7 +127452,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/pagermon/pagermon"
    ],
@@ -126841,6 +127566,11 @@
      "date": "2026-12-16",
      "members": 364,
      "online": 50
+    },
+    {
+     "date": "2026-12-20",
+     "members": 363,
+     "online": 48
     }
    ],
    "category": null,
@@ -133974,7 +134704,7 @@
    "discord_name": "All Hands Active (AHA!)",
    "discord_description": null,
    "members": 61,
-   "online": 15,
+   "online": 7,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -133987,7 +134717,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://allhandsactive.org/"
    ],
@@ -134106,6 +134836,11 @@
      "date": "2026-12-16",
      "members": 61,
      "online": 15
+    },
+    {
+     "date": "2026-12-20",
+     "members": 61,
+     "online": 7
     }
    ],
    "category": "regional",
@@ -134323,8 +135058,8 @@
    "guild_id": "690230523615772736",
    "discord_name": "801 Labs",
    "discord_description": "801 Labs is a Salt Lake City based hackerspace created by local IT, electronics, and information security enthusiasts.",
-   "members": 2642,
-   "online": 593,
+   "members": 2648,
+   "online": 380,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -134337,7 +135072,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://801labs.org/"
    ],
@@ -134456,6 +135191,11 @@
      "date": "2026-12-16",
      "members": 2642,
      "online": 593
+    },
+    {
+     "date": "2026-12-20",
+     "members": 2648,
+     "online": 380
     }
    ],
    "category": "regional",
@@ -134519,7 +135259,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://bsidessf.org/"
    ],
@@ -134896,7 +135636,7 @@
    "discord_name": "Brmlab",
    "discord_description": null,
    "members": 152,
-   "online": 36,
+   "online": 31,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -134909,7 +135649,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://brmlab.cz/"
    ],
@@ -135028,6 +135768,11 @@
      "date": "2026-12-16",
      "members": 152,
      "online": 36
+    },
+    {
+     "date": "2026-12-20",
+     "members": 152,
+     "online": 31
     }
    ],
    "category": "regional",
@@ -135098,7 +135843,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://bitraf.no/slack-invite/",
     "https://bitraf.no/"
@@ -135170,7 +135915,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://wiki.hackerspace.pl/kontakt"
    ],
@@ -137136,8 +137881,8 @@
    "guild_id": "417764695873683467",
    "discord_name": "BleepingComputer",
    "discord_description": null,
-   "members": 1643,
-   "online": 141,
+   "members": 1641,
+   "online": 124,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -137150,7 +137895,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-13",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.bleepingcomputer.com/forums/t/730914/the-bleepingcomputer-official-discord-chat-server-come-join-the-fun/"
    ],
@@ -137269,6 +138014,11 @@
      "date": "2026-12-16",
      "members": 1643,
      "online": 141
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1641,
+     "online": 124
     }
    ],
    "category": "creator",
@@ -139765,7 +140515,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://veteransec.com/slack/"
    ],
@@ -140802,7 +141552,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.blackgirlshack.org/Join"
    ],
@@ -141079,7 +141829,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://outintech.com/join"
    ],
@@ -141287,7 +142037,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://vetsec.org/join-us/"
    ],
@@ -141358,7 +142108,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.blacksincyberconf.com/online-community"
    ],
@@ -142078,7 +142828,7 @@
    "discord_name": "/bin/hacken",
    "discord_description": null,
    "members": 160,
-   "online": 32,
+   "online": 31,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -142091,7 +142841,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://binhacken.de"
    ],
@@ -142200,6 +142950,11 @@
      "date": "2026-12-16",
      "members": 160,
      "online": 32
+    },
+    {
+     "date": "2026-12-20",
+     "members": 160,
+     "online": 31
     }
    ],
    "category": "regional",
@@ -142397,7 +143152,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://ccchb.de/"
    ],
@@ -143041,7 +143796,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://c-base.org/"
    ],
@@ -143112,7 +143867,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.wak-lab.org"
    ],
@@ -145141,7 +145896,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://afra-berlin.de/"
    ],
@@ -146704,7 +147459,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://base48.cz"
    ],
@@ -146774,7 +147529,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://Arete.Study"
    ],
@@ -146881,6 +147636,11 @@
     },
     {
      "date": "2026-12-16",
+     "members": 13,
+     "online": 4
+    },
+    {
+     "date": "2026-12-20",
      "members": 13,
      "online": 4
     }
@@ -147021,7 +147781,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://c3d2.de/"
    ],
@@ -148260,7 +149020,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://0x08.in"
    ],
@@ -148319,7 +149079,7 @@
    "discord_name": "AlpSec",
    "discord_description": null,
    "members": 149,
-   "online": 33,
+   "online": 24,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -148332,7 +149092,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://alpsec.at"
    ],
@@ -148441,6 +149201,11 @@
      "date": "2026-12-16",
      "members": 149,
      "online": 33
+    },
+    {
+     "date": "2026-12-20",
+     "members": 149,
+     "online": 24
     }
    ],
    "category": "regional",
@@ -149559,8 +150324,8 @@
    "guild_id": "506783130854621197",
    "discord_name": "Pixelbar - Hackerspace",
    "discord_description": null,
-   "members": 449,
-   "online": 50,
+   "members": 451,
+   "online": 67,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -149573,7 +150338,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.pixelbar.nl"
    ],
@@ -149677,6 +150442,11 @@
      "date": "2026-12-16",
      "members": 449,
      "online": 50
+    },
+    {
+     "date": "2026-12-20",
+     "members": 451,
+     "online": 67
     }
    ],
    "category": "regional",
@@ -150013,7 +150783,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://acmelabs.space"
    ],
@@ -150081,7 +150851,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://vaasa.hacklab.fi/"
    ],
@@ -150151,7 +150921,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://cadrspace.ru/"
    ],
@@ -151558,7 +152328,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.attraktor.org"
    ],
@@ -151850,7 +152620,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.c3re.de/"
    ],
@@ -152451,7 +153221,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://breizh-entropy.org/"
    ],
@@ -152519,7 +153289,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://hackerspace-bamberg.de"
    ],
@@ -152588,7 +153358,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://www.57north.org.uk"
    ],
@@ -152795,7 +153565,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://0x90.space"
    ],
@@ -153946,7 +154716,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.usrspace.at"
    ],
@@ -154422,7 +155192,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://unit.abbiamoundominio.org/"
    ],
@@ -154994,8 +155764,8 @@
    "guild_id": "600249312684933140",
    "discord_name": "voidwarranties",
    "discord_description": null,
-   "members": 158,
-   "online": 12,
+   "members": 157,
+   "online": 22,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -155008,7 +155778,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://we.voidwarranties.be"
    ],
@@ -155097,6 +155867,11 @@
      "date": "2026-12-15",
      "members": 158,
      "online": 12
+    },
+    {
+     "date": "2026-12-20",
+     "members": 157,
+     "online": 22
     }
    ],
    "category": "regional",
@@ -155808,7 +156583,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://ackspace.nl/"
    ],
@@ -155876,7 +156651,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://technikkultur-erfurt.de/start"
    ],
@@ -156224,7 +156999,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://www.brixel.be"
    ],
@@ -156292,7 +157067,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://berlin.ccc.de/"
    ],
@@ -156433,7 +157208,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://brmlab.cz/"
    ],
@@ -156491,7 +157266,7 @@
    "discord_name": "Port39 e.V.",
    "discord_description": null,
    "members": 180,
-   "online": 15,
+   "online": 27,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -156504,7 +157279,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://port39.de"
    ],
@@ -156608,6 +157383,11 @@
      "date": "2026-12-16",
      "members": 180,
      "online": 15
+    },
+    {
+     "date": "2026-12-20",
+     "members": 180,
+     "online": 27
     }
    ],
    "category": "regional",
@@ -156669,7 +157449,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://www.binary-kitchen.de/"
    ],
@@ -157248,7 +158028,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://koeln.ccc.de/"
    ],
@@ -158537,7 +159317,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://c-hack.de"
    ],
@@ -159844,7 +160624,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://bytewerk.org/"
    ],
@@ -159996,7 +160776,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://undef.club"
    ],
@@ -161232,7 +162012,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://ballarathackerspace.org.au"
    ],
@@ -161368,7 +162148,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://base12.com.br"
    ],
@@ -161714,7 +162494,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.warpzone.ms/"
    ],
@@ -161858,7 +162638,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.cccgoe.de/"
    ],
@@ -162402,7 +163182,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://www.hamburg.ccc.de/"
    ],
@@ -163070,7 +163850,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.werkraum.space/"
    ],
@@ -163725,22 +164505,22 @@
    "invite_code": "anmggPyVcs",
    "guild_id": "1515009312450416740",
    "discord_name": "Brunel Cybersecurity Society",
-   "discord_description": null,
-   "members": 22,
+   "discord_description": "Brunel Cyber Security Society 🛡 – workshops and CTFs at Brunel University London. Beginners welcome, and you can lurk first if you like.",
+   "members": 25,
    "online": 3,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
    "discoverable": false,
-   "community_features": false,
-   "verification_level": 0,
+   "community_features": true,
+   "verification_level": 1,
    "vanity": null,
-   "icon_url": "https://cdn.discordapp.com/icons/1515009312450416740/868b77559e863665702a105b1ec255c8.png?size=128",
+   "icon_url": "https://cdn.discordapp.com/icons/1515009312450416740/466f13f68f18b893fc2327bc3cbc7659.png?size=128",
    "invite_expires_at": null,
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/brunelcybersec"
    ],
@@ -163848,6 +164628,11 @@
     {
      "date": "2026-12-16",
      "members": 22,
+     "online": 3
+    },
+    {
+     "date": "2026-12-20",
+     "members": 25,
      "online": 3
     }
    ],
@@ -164257,7 +165042,7 @@
    "nsfw": false,
    "invite_status": "dead",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://github.com/uolcybersec"
    ],
@@ -165107,7 +165892,7 @@
    "discord_name": "USC CybOrg",
    "discord_description": null,
    "members": 238,
-   "online": 37,
+   "online": 20,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -165120,7 +165905,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://usccyb.org/"
    ],
@@ -165209,6 +165994,11 @@
      "date": "2026-12-15",
      "members": 238,
      "online": 37
+    },
+    {
+     "date": "2026-12-20",
+     "members": 238,
+     "online": 20
     }
    ],
    "category": "regional",
@@ -165429,7 +166219,7 @@
    "discord_name": "ACM Security",
    "discord_description": null,
    "members": 395,
-   "online": 69,
+   "online": 45,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -165442,7 +166232,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://security.mstacm.org/"
    ],
@@ -165551,6 +166341,11 @@
      "date": "2026-12-16",
      "members": 395,
      "online": 69
+    },
+    {
+     "date": "2026-12-20",
+     "members": 395,
+     "online": 45
     }
    ],
    "category": "ctf",
@@ -165937,7 +166732,7 @@
    "discord_name": "UWaterloo Cybersecurity Club",
    "discord_description": null,
    "members": 742,
-   "online": 153,
+   "online": 50,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -165950,7 +166745,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.linkedin.com/posts/ian-korovinsky_join-the-uwaterloo-cybersecurity-club-discord-activity-7105173785598705664-vBqn"
    ],
@@ -166039,6 +166834,11 @@
      "date": "2026-12-15",
      "members": 742,
      "online": 153
+    },
+    {
+     "date": "2026-12-20",
+     "members": 742,
+     "online": 50
     }
    ],
    "category": "ctf",
@@ -166659,7 +167459,7 @@
    "discord_name": "OU Cyber Security Society",
    "discord_description": "This server is for Students of the Open University.  We are a collective who enjoy learning about Cyber Security.",
    "members": 1242,
-   "online": 74,
+   "online": 99,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -166672,7 +167472,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.oustudents.com/organisation/6552/"
    ],
@@ -166776,6 +167576,11 @@
      "date": "2026-12-16",
      "members": 1242,
      "online": 74
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1242,
+     "online": 99
     }
    ],
    "category": "ctf",
@@ -166898,8 +167703,8 @@
    "guild_id": "681251412155564080",
    "discord_name": "polygl0ts",
    "discord_description": null,
-   "members": 930,
-   "online": 49,
+   "members": 929,
+   "online": 78,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -166912,7 +167717,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://polygl0ts.ch/contact.html"
    ],
@@ -167016,6 +167821,11 @@
      "date": "2026-12-16",
      "members": 930,
      "online": 49
+    },
+    {
+     "date": "2026-12-20",
+     "members": 929,
+     "online": 78
     }
    ],
    "category": "ctf",
@@ -167738,7 +168548,7 @@
    "discord_name": "Programming Club, IIT Kanpur",
    "discord_description": "We are a community of IIT Kanpur students highly enthusiastic about all aspects of programming.",
    "members": 6202,
-   "online": 34,
+   "online": 73,
    "size_tier": "medium",
    "verified": false,
    "partnered": false,
@@ -167751,7 +168561,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://pclub.in/about/",
     "https://pclub.in/ (Programming Club IITK, which wiredin is the InfoSec/CTF team of)"
@@ -167856,6 +168666,11 @@
      "date": "2026-12-16",
      "members": 6202,
      "online": 34
+    },
+    {
+     "date": "2026-12-20",
+     "members": 6202,
+     "online": 73
     }
    ],
    "category": "general",
@@ -170027,7 +170842,7 @@
    "discord_name": "0x1337 IIITH",
    "discord_description": null,
    "members": 789,
-   "online": 25,
+   "online": 10,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -170040,7 +170855,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://clubs.iiit.ac.in/clubs/hacking.club"
    ],
@@ -170149,6 +170964,11 @@
      "date": "2026-12-16",
      "members": 789,
      "online": 25
+    },
+    {
+     "date": "2026-12-20",
+     "members": 789,
+     "online": 10
     }
    ],
    "category": "ctf",
@@ -170197,8 +171017,8 @@
    "guild_id": "705648249624592414",
    "discord_name": "UTS:CSEC",
    "discord_description": null,
-   "members": 1714,
-   "online": 174,
+   "members": 1712,
+   "online": 222,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -170211,7 +171031,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://utscyber.org/"
    ],
@@ -170300,6 +171120,11 @@
      "date": "2026-12-15",
      "members": 1714,
      "online": 174
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1712,
+     "online": 222
     }
    ],
    "category": "ctf",
@@ -170851,8 +171676,8 @@
    "guild_id": "1075093756543512606",
    "discord_name": "OTERIA",
    "discord_description": null,
-   "members": 413,
-   "online": 31,
+   "members": 415,
+   "online": 65,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -170865,7 +171690,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.oteria.fr/"
    ],
@@ -170969,6 +171794,11 @@
      "date": "2026-12-16",
      "members": 413,
      "online": 31
+    },
+    {
+     "date": "2026-12-20",
+     "members": 415,
+     "online": 65
     }
    ],
    "category": "learning",
@@ -171338,8 +172168,8 @@
    "guild_id": "1015256813437993030",
    "discord_name": "BINUS University Official",
    "discord_description": "Leading Private University in Indonesia, committed to providing Quality Education and Innovative Programs for Students",
-   "members": 17921,
-   "online": 3436,
+   "members": 17922,
+   "online": 3348,
    "size_tier": "large",
    "verified": false,
    "partnered": false,
@@ -171352,7 +172182,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://binus.ac.id/"
    ],
@@ -171461,6 +172291,11 @@
      "date": "2026-12-16",
      "members": 17921,
      "online": 3436
+    },
+    {
+     "date": "2026-12-20",
+     "members": 17922,
+     "online": 3348
     }
    ],
    "category": "general",
@@ -171679,8 +172514,8 @@
    "guild_id": "1261834726998802443",
    "discord_name": "Applications for Singapore Student Merger Team",
    "discord_description": null,
-   "members": 144,
-   "online": 11,
+   "members": 142,
+   "online": 17,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -171693,7 +172528,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://ctftime.org/team/299075"
    ],
@@ -171802,6 +172637,11 @@
      "date": "2026-12-16",
      "members": 144,
      "online": 11
+    },
+    {
+     "date": "2026-12-20",
+     "members": 142,
+     "online": 17
     }
    ],
    "category": "ctf",
@@ -172667,7 +173507,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://wiki.hackerspaces.org/Åpen_sone_for_eksperimentell_informatikk"
    ],
@@ -173950,7 +174790,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://wiki.hackerspaces.org/CCC_Freiburg"
    ],
@@ -174402,7 +175242,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://wiki.hackerspaces.org/Calango_hacker_clube"
    ],
@@ -174479,7 +175319,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://wiki.hackerspaces.org/Victoria_Makerspace"
    ],
@@ -174973,7 +175813,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://wiki.hackerspaces.org/Build_Brighton"
    ],
@@ -175182,7 +176022,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://wiki.hackerspaces.org/091_Labs"
    ],
@@ -175524,7 +176364,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://wiki.hackerspaces.org/Potteries"
    ],
@@ -176377,7 +177217,7 @@
    "discord_name": "BYUCTF",
    "discord_description": "https://ctftime.org/event/3247",
    "members": 1677,
-   "online": 222,
+   "online": 232,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -176390,7 +177230,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://ctftime.org/event/3247/"
    ],
@@ -176499,6 +177339,11 @@
      "date": "2026-12-16",
      "members": 1677,
      "online": 222
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1677,
+     "online": 232
     }
    ],
    "category": "ctf",
@@ -177390,8 +178235,8 @@
    "guild_id": "1003684703284498462",
    "discord_name": "BambooFox",
    "discord_description": null,
-   "members": 926,
-   "online": 217,
+   "members": 925,
+   "online": 243,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -177404,7 +178249,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://bamboofox.org/"
    ],
@@ -177513,6 +178358,11 @@
      "date": "2026-12-16",
      "members": 926,
      "online": 217
+    },
+    {
+     "date": "2026-12-20",
+     "members": 925,
+     "online": 243
     }
    ],
    "category": "ctf",
@@ -178223,8 +179073,8 @@
    "guild_id": "753364701315989546",
    "discord_name": "UofTCTF",
    "discord_description": "Home of the University of Toronto Capture The Flag Team (UofTCTF), the largest cybersecurity community at UofT. We bring together students who are passionate or simply curious about cybersecurity. Join us for competitions, workshops, and fun social events throughout the year!",
-   "members": 1428,
-   "online": 300,
+   "members": 1425,
+   "online": 141,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -178237,7 +179087,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://discord.uoftctf.org (redirects to discord.gg/MxuUeCtRVA); also listed on github.com/UofTCTF org profile"
    ],
@@ -178326,6 +179176,11 @@
      "date": "2026-12-15",
      "members": 1428,
      "online": 300
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1425,
+     "online": 141
     }
    ],
    "category": "ctf",
@@ -178544,8 +179399,8 @@
    "guild_id": "420641870692220948",
    "discord_name": "/upb/hack",
    "discord_description": "Learn more about IT security. We meet regularly and participate in Capture The Flag competitions 🚩",
-   "members": 257,
-   "online": 15,
+   "members": 256,
+   "online": 32,
    "size_tier": "tiny",
    "verified": false,
    "partnered": false,
@@ -178558,7 +179413,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://upbhack.de/"
    ],
@@ -178647,6 +179502,11 @@
      "date": "2026-12-15",
      "members": 257,
      "online": 15
+    },
+    {
+     "date": "2026-12-20",
+     "members": 256,
+     "online": 32
     }
    ],
    "category": "ctf",
@@ -178875,7 +179735,7 @@
    "nsfw": false,
    "invite_status": "unchecked",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://artifactory.org.au"
    ],
@@ -179074,7 +179934,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://www.varnalab.org/bg/contacts"
    ],
@@ -179513,7 +180373,7 @@
    "nsfw": false,
    "invite_status": "unknown",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://boringplace.org"
    ],
@@ -179656,7 +180516,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-20",
    "sources": [
     "http://vanhack.ca"
    ],
@@ -180053,7 +180913,7 @@
    "discord_name": "BYU Cybersecurity",
    "discord_description": "The official hub for the BYU Cybersecurity program and related student involvement.",
    "members": 661,
-   "online": 82,
+   "online": 45,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -180066,7 +180926,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://byu-csa.github.io/"
    ],
@@ -180175,6 +181035,11 @@
      "date": "2026-12-16",
      "members": 661,
      "online": 82
+    },
+    {
+     "date": "2026-12-20",
+     "members": 661,
+     "online": 45
     }
    ],
    "category": "ctf",
@@ -180223,8 +181088,8 @@
    "guild_id": "842092618728865792",
    "discord_name": "BCACTF",
    "discord_description": null,
-   "members": 1832,
-   "online": 204,
+   "members": 1826,
+   "online": 199,
    "size_tier": "small",
    "verified": false,
    "partnered": false,
@@ -180237,7 +181102,7 @@
    "nsfw": false,
    "invite_status": "ok",
    "first_seen": "2026-09-14",
-   "last_checked": "2026-12-16",
+   "last_checked": "2026-12-20",
    "sources": [
     "https://bcactf.com"
    ],
@@ -180346,6 +181211,11 @@
      "date": "2026-12-16",
      "members": 1832,
      "online": 204
+    },
+    {
+     "date": "2026-12-20",
+     "members": 1826,
+     "online": 199
     }
    ],
    "category": "ctf",
@@ -184303,13 +185173,13 @@
   }
  ],
  "last_import": "2026-09-14",
- "last_refresh": "2026-12-19",
+ "last_refresh": "2026-12-20",
  "stats": {
   "total": 1281,
-  "ok": 216,
-  "dead": 4,
-  "errors": 5,
+  "ok": 218,
+  "dead": 12,
+  "errors": 1,
   "skipped": 0,
-  "seconds": 196
+  "seconds": 229
  }
 }
